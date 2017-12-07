@@ -47,6 +47,8 @@ Curated list of good software resources, which are open source or free (like in 
  * http://www.urbanterror.info/ Q3-basiertes Urban terror Counterstrike remake
  * http://orbit.medphys.ucl.ac.uk/ Orbiter (Freeware only)
  * http://www.wcsaga.com/downloads/files/releases.html Wing Commander Saga The Darkest Dawn (Freeware)
+ * https://www.minetest.net/ open source minecraft clone
+ * http://opensimulator.org/ open source second life clone
 
 
 ### Site maintenance
@@ -117,6 +119,7 @@ Curated list of good software resources, which are open source or free (like in 
    * Screen Recording freeware http://www.debugmode.com/wink/ 
    * Opensource Webex Alternative http://openmeetings.apache.org/ 
    * Open Broadcaster screencast streaming Software https://obsproject.com/
+   * Monaserver RTMP server http://www.monaserver.ovh/
 
 
 ### Password vaults
