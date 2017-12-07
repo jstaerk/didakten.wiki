@@ -34,9 +34,10 @@ Curated list of good software resources, which are open source or free (like in 
  * VLC-based teacher/student PC remote control https://github.com/veyon
  * https://www.geogebra.org Open source interactive geography graphics
 
-### Internet 
+### Internet / Networking
   * Filezilla
   * WinSCP
+  * Open source airdrop https://github.com/cowbell/sharedrop
 
 ### Games
  * Frozen Bubble http://www.frozen-bubble.org/
