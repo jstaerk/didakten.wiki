@@ -260,6 +260,7 @@ Curated list of good software resources, which are open source or free (like in 
   * Zend Framework (kaum Erfahrung)
   * Codeigniger
   * Symfony
+  * https://swagger.io/ API framework
   * http://angularjs.org/ web app framework
   * responsive framework http://foundation.zurb.com/
   * frontend framework: http://twitter.github.io/bootstrap/
