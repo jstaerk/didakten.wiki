@@ -273,6 +273,9 @@ Curated list of good software resources, which are open source or free (like in 
   * Jquery Mobile 
 
 
+### Server based system tools
+* https://www.proxmox.com/de/ Virtualization server (VMware ESXI open Source alternative)
+
 ### Wordpress
 * https://www.wordfence.com/ security pluging / buddypress social plugin
 * WR pagebuilder https://de.wordpress.org/plugins/wr-pagebuilder/ Drag and Drop page builder with Bootstrap-alike elements like Carousel, Slider
