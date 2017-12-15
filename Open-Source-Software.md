@@ -196,6 +196,7 @@ Curated list of good software resources, which are open source or free (like in 
  * Open Source BI http://community.pentaho.com/ Kettle automated and conditional conversion
  * Mysql-spalten/memorybasierte database https://www.infobright.org/ 
  * MariaDB Columstore https://mariadb.com/de/node/819
+ * in memory column based postgres https://www.citusdata.com/product/community
  * MySQL profiler https://www.jetprofiler.com/, mysql-cluster http://galeracluster.com/
  * MySQL DataLoader-Tool/Migration von MS SQL/Synchronisation of databases http://www.dbload.com/
  * MySQL Change Data Capture (CDC) https://github.com/whitesock/open-replicator
