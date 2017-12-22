@@ -16,19 +16,22 @@ Curated list of good software resources, which are open source or free (like in 
    * www.blender.org (also game engine)
    * Assimp (3d model converter)
 
-### Office, PIM, Resource planning and productivity
- * Mind maps: Open Source Freemind http://freemind.sourceforge.net/wiki/index.php/Main_Page Freeware http://www.xmind.net/ . Online: http://www.mindmup.com
- * Project management: http://www.ganttproject.biz
+### Business, Office, Banking, Resource planning
+   * Fakturama https://www.fakturama.info/
  * http://de.openoffice.org and Office-Teamwork/Collaboration/Filesharing http://www.teamdrive.net/
  * http://www.gnuaccounting.org
  * Time tracker: Task coach z.B. von http://www.taskcoach.org, http://www.getklok.com/
  * DTP: Scribus http://www.scribus.net
- * DMS: http://www.steuertipps.de/lp/belegmanager, web basiert: https://mayan.readthedocs.io/en/latest/, https://github.com/danielquinn/paperless, https://github.com/openpaperwork/paperwork
+ * Java fat client+java applet resource planner http://rapla.org/
+ * Hibiscus online banking http://www.willuhn.de/products/hibiscus/
+
+### PIM, Mindmaps, PDF and productivity
+ * Mind maps: Open Source Freemind http://freemind.sourceforge.net/wiki/index.php/Main_Page Freeware http://www.xmind.net/ . Online: http://www.mindmup.com
+ * Project management: http://www.ganttproject.biz
+ * DMS: http://www.steuertipps.de/lp/belegmanager 
  * Free PDF printer: http://www.pdfforge.org/pdfcreator
  * PDF helper tool (cut/merge PDFs pagewise): http://www.pdfsam.org
  * taxbird, http://www.taxbird.de/, only USt and LSt.
- * Java fat client+java applet resource planner http://rapla.org/
- * Hibiscus online banking http://www.willuhn.de/products/hibiscus/
  
 ### Education
  * VLC-based teacher/student PC remote control https://github.com/veyon
@@ -294,6 +297,7 @@ Curated list of good software resources, which are open source or free (like in 
    * Alfresco
    * Resourcespace (Digital Asset Management) http://www.resourcespace.org/
    * Seafile (dropbox-alternative)
+   * https://mayan.readthedocs.io/en/latest/, https://github.com/danielquinn/paperless, https://github.com/openpaperwork/paperwork
 ### Documentation management
    * http://doc-book.sourceforge.net/homepage/
    * living style guide bspw. https://sourcejs.com/ oder https://trulia.github.io/hologram/
