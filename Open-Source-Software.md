@@ -107,6 +107,7 @@ Curated list of good software resources, which are open source or free (like in 
    * GDevelop game engine http://www.en.compilgames.net/main-de.html, 2d game engine https://godotengine.org/
    * Git changes visualisiert http://gource.io/
    * Translation application for .po files https://poedit.net/
+   * Oauth GUI client https://github.com/mitraman/OAuthTestClient
 
 
 ### Multimedia
