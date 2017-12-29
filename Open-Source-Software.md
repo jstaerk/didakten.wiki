@@ -11,6 +11,7 @@ Curated list of good software resources, which are open source or free (like in 
  * Font design: http://fontforge.sourceforge.net/
  * Jalbum html gallery software http://jalbum.net/
  * Andreamosaic http://www.andreaplanet.com/andreamosaic/ , render big pictures from thousands of small ones
+ * http://hugin.sourceforge.net/ Panorama photo stitcher
 
 ### 3d graphics
    * www.blender.org (also game engine)
