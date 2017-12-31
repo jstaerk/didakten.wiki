@@ -29,14 +29,13 @@ Caution: Some sites may provide mixed content, watch the license
  * https://www.toptal.com/designers/subtlepatterns/ (nur Hintergründe)
 
 ## Templates, CSS boilerplates
- * http://www.freecsstemplates.org/
+ * https://templated.co/
  * http://www.oswd.org/
- * http://opensourcetemplates.org/
  * http://www.openwebdesign.org/
  * Bootstrap-Templates http://bootswatch.com/ ,  http://startbootstrap.com/
 
-## Vectors 
- * http://www.openclipart.org
+## Vectors/Cliparts 
+ * http://www.openclipart.org Public domain SVG files
 ## Fonts
  * https://www.fontsquirrel.com/
  * http://www.openfontlibrary.org
