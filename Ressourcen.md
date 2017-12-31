@@ -14,23 +14,17 @@ Caution: Some sites may provide mixed content, watch the license
  * http://www.freedigitalphotos.net/
  * http://www.publicdomainpictures.net/
  * http://www.freeimages.com
- * http://search.creativecommons.org/
  * http://www.sxc.hu/
  * http://www.pixelio.de/
- * http://fotogrph.com/
  * https://stocksnap.io/
  * https://unsplash.com/
  * http://www.gratisography.com/
  * http://negativespace.co/photos/
- * http://littlevisuals.co/
  * http://www.lifeofpix.com/gallery/
- * http://www.imcreator.com/
- * https://stock.tookapic.com/
  * http://stokpic.com/
  * http://www.splashbase.co/
  * https://www.pexels.com/
  * http://magdeleine.co/
- * https://picjumbo.com
  * http://commons.wikimedia.org/wiki/Hauptseite
  * https://www.toptal.com/designers/subtlepatterns/ (nur Hintergründe)
 
