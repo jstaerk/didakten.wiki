@@ -6,7 +6,6 @@ Caution: Some sites may provide mixed content, watch the license
  * Test: Lizenzfreie Bilddatenbanken http://www.netzwelt.de/news/74676_2-im-vergleich-lizenzfreie-bilddatenbanken-im.html
    * http://photocase.de
    * http://pixelquelle.de
-   * http://aboutpixel.de
  * Royalty free images http://www.smashingmagazine.com/2009/08/16/free-and-commercial-stock-photography-sites/
  * 17 free image sites http://bootstrapbay.com/blog/free-stock-photos/
  * https://pixabay.com/ bzw. https://picsbuffet.com/pixabay/ 
