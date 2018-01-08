@@ -28,6 +28,10 @@ Caution: Some sites may provide mixed content, watch the license
  * http://commons.wikimedia.org/wiki/Hauptseite
  * https://www.toptal.com/designers/subtlepatterns/ (nur Hintergründe)
 
+## Videos
+ * https://videos.pexels.com/
+ * https://www.videvo.net/stock-video-footage/
+
 ## Templates, CSS boilerplates
  * https://templated.co/
  * http://www.oswd.org/
