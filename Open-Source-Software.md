@@ -285,7 +285,7 @@ Curated list of good software resources, which are open source or free (like in 
 
 ### Wordpress
 * https://www.wordfence.com/ security pluging / buddypress social plugin
-* WR pagebuilder https://de.wordpress.org/plugins/wr-pagebuilder/ Drag and Drop page builder with Bootstrap-alike elements like Carousel, Slider
+* pagebuilder https://de.wordpress.org/plugins/wr-pagebuilder/ Drag and Drop page builder with Bootstrap-alike elements like Carousel, Slider, https://visualcomposer.io/
 * https://de.wordpress.org/plugins/wp-migrate-db/ Move Wordpress-DB to other server
 * https://de.wordpress.org/plugins/wordpress-seo/ SEO-Optimizer
 * https://de.wordpress.org/plugins/wp-database-backup/ Automatic DB-Export
