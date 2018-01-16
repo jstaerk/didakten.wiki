@@ -81,3 +81,10 @@ Caution: Some sites may provide mixed content, watch the license
  * http://www.doschdesign.com/
  * http://opengameart.org/
  * http://grabcad.com/
+
+## Curated lists of beautiful homepages (inspiration)
+ * httpster.net 
+ * https://www.siteinspire.com/
+ * https://www.awwwards.com/
+ * http://www.uitemple.com/
+ * https://uimovement.com/
