@@ -294,6 +294,7 @@ Curated list of good software resources, which are open source or free (like in 
 * https://de.wordpress.org/plugins/qtranslate-x/ Translate contents 
 * https://de.wordpress.org/plugins/nextgen-gallery/ Gallery
 * https://wpbean.com/product/wpb-filterable-portfolio/ Filterbares Portfolio
+* https://de.wordpress.org/plugins/content-aware-sidebars/ Content aware sidebars
 * Themes e.g. : https://de.wordpress.org/themes/onepress/ and https://de.wordpress.org/themes/anderson-lite/
 
 ### Document management
