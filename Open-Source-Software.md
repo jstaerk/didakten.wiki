@@ -282,6 +282,7 @@ Curated list of good software resources, which are open source or free (like in 
 
 ### Server based system tools
 * https://www.proxmox.com/de/ Virtualization server (VMware ESXI open Source alternative)
+* https://www.proxmox.com/de/proxmox-mail-gateway Anti Spam Gateway
 
 ### Wordpress
 * https://www.wordfence.com/ security pluging / buddypress social plugin
