@@ -294,6 +294,7 @@ Curated list of good software resources, which are open source or free (like in 
 * https://de.wordpress.org/plugins/search/managewp/ Multi-Installation-Tool (distribute Plugins) and joint update: Managewp
 * https://de.wordpress.org/plugins/qtranslate-x/ Translate contents 
 * https://de.wordpress.org/plugins/nextgen-gallery/ Gallery
+* https://de.wordpress.org/plugins/autodescription/ The SEO Framework
 * https://wpbean.com/product/wpb-filterable-portfolio/ Filterbares Portfolio
 * https://de.wordpress.org/plugins/content-aware-sidebars/ Content aware sidebars
 * Themes e.g. : https://de.wordpress.org/themes/onepress/ and https://de.wordpress.org/themes/anderson-lite/
