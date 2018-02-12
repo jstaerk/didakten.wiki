@@ -162,7 +162,7 @@ Curated list of good software resources, which are open source or free (like in 
    * local search engine http://docfetcher.sourceforge.net/de/
    * http://rundeck.org/ job scheduler with user mnt
    * https://etcher.io/ ISO writer
-   * web console http://sshkeybox.org/
+   * web console with ssh key management https://github.com/skavanagh/KeyBox
    * sync setting files https://github.com/lra/mackup
    * pandorafms.org 
    * http://www.freenas.org/
