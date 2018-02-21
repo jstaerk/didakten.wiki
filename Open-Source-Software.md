@@ -113,6 +113,40 @@ Curated list of good software resources, which are open source or free (like in 
    * Git changes visualisiert http://gource.io/
    * Translation application for .po files https://poedit.net/
    * Oauth GUI client https://github.com/mitraman/OAuthTestClient
+#### JQuery Plugins
+* http://datatables.net for tables/pagination etc tablesorter from http://mottie.github.io/tablesorter/
+* multiple-select/tagging http://harvesthq.github.io/chosen/ or (better) http://ivaynberg.github.io/select2/, 
+* datepicker https://plugins.jquery.com/filthypillow/,  
+* Uploader:  Uploader: http://www.dropzonejs.com/ 
+* Carousel/Slider http://kenwheeler.github.io/slick/ or https://flickity.metafizzy.co/, 
+* Form validator: http://parsleyjs.org/, 
+* Galleries: FancyBox2 http://fancyapps.com/fancybox/ 
+* Miscellaneous https://github.com/ivoviz/feedback , 
+* video player http://jplayer.org/, 
+* Tree/Hierachy https://www.jstree.com/, https://cookieconsent.insites.com/. 
+* Zoom: http://www.elevateweb.co.uk/image-zoom, Scroll magic: http://scrollmagic.io/ 
+* Reveal when scrolling https://github.com/matthieua/WOW
+#### Bootstrap Plugins
+* Date Range Picker http://www.daterangepicker.com/ 
+* Treeview http://jonmiles.github.io/bootstrap-treeview/ bzw. https://github.com/jonmiles/bootstrap-treeview,
+* Notification / alert messages http://bootstrap-notify.remabledesigns.com/ 
+* Multi-select https://github.com/davidstutz/bootstrap-multiselect, 
+* Wizard https://github.com/VinceG/twitter-bootstrap-wizard scrollspy:eingebaut
+#### Wordpress Plugins
+* https://www.wordfence.com/ security pluging / buddypress social plugin
+* pagebuilder https://de.wordpress.org/plugins/wr-pagebuilder/ Drag and Drop page builder with Bootstrap-alike elements like Carousel, Slider, https://visualcomposer.io/
+* https://wp-sync-db.github.io/ opensource-version of https://de.wordpress.org/plugins/wp-migrate-db/ Move Wordpress-DB to other server
+* https://de.wordpress.org/plugins/wordpress-seo/ SEO-Optimizer
+* https://de.wordpress.org/plugins/wp-database-backup/ Automatic DB-Export
+* https://de.wordpress.org/plugins/w3-total-cache/ Cache
+* https://wordpress.org/plugins/content-aware-sidebars/ Content aware sidebars
+* https://de.wordpress.org/plugins/search/managewp/ Multi-Installation-Tool (distribute Plugins) and joint update: Managewp
+* https://de.wordpress.org/plugins/qtranslate-x/ Translate contents 
+* https://de.wordpress.org/plugins/nextgen-gallery/ Gallery
+* https://de.wordpress.org/plugins/autodescription/ The SEO Framework
+* https://wpbean.com/product/wpb-filterable-portfolio/ Filterbares Portfolio
+* https://de.wordpress.org/plugins/content-aware-sidebars/ Content aware sidebars
+* Themes e.g. : https://de.wordpress.org/themes/onepress/ and https://de.wordpress.org/themes/anderson-lite/
 
 
 ### Multimedia
@@ -247,8 +281,6 @@ Curated list of good software resources, which are open source or free (like in 
  * Open-Source-Pastebin https://privatebin.info/
  * Javascript Password Strength https://blogs.dropbox.com/tech/2012/04/zxcvbn-realistic-password-strength-estimation/
  * Monolog PHP logger https://github.com/Seldaek/monolog
- * JQuery http://www.jquery.com : Javascript-Effekte (gute Plugins: tablesorter von http://mottie.github.io/tablesorter/, multiple-select/tagging http://harvesthq.github.io/chosen/, http://ivaynberg.github.io/select2/, datepicker https://plugins.jquery.com/filthypillow/,  Uploader: http://demo.tutorialzine.com/2013/05/mini-ajax-file-upload-form/, http://www.plupload.com/example_jquery_ui.php, Carousel/Slider http://kenwheeler.github.io/slick/, Form validator: http://jqueryvalidation.org/, http://parsleyjs.org/), Gallerien: FancyBox2 http://fancyapps.com/fancybox/ , Uploader: http://www.dropzonejs.com/ , http://datatables.net für Tabellen/Paginierung etc, https://github.com/ivoviz/feedback , video player http://jplayer.org/, Tree/Baum/Hierachie https://www.jstree.com/, https://cookieconsent.insites.com/. Zoom: http://www.elevateweb.co.uk/image-zoom, Scroll magic: http://scrollmagic.io/ Reveal when scrolling https://github.com/matthieua/WOW
- * Bootstrap Date Range Picker http://www.daterangepicker.com/ Treeview http://jonmiles.github.io/bootstrap-treeview/ bzw. https://github.com/jonmiles/bootstrap-treeview, Notification / alert messages http://bootstrap-notify.remabledesigns.com/ Multi-select https://github.com/davidstutz/bootstrap-multiselect, Wizard https://github.com/VinceG/twitter-bootstrap-wizard scrollspy:eingebaut
  * Charts: https://d3js.org/, http://canvasjs.com/ (kommerziell)
  * Java: Spring boot, jhipster, http://www.dropwizard.io/
  * Bibliotheken vergleichen https://php.libhunt.com/
@@ -284,21 +316,6 @@ Curated list of good software resources, which are open source or free (like in 
 * https://www.proxmox.com/de/ Virtualization server (VMware ESXI open Source alternative)
 * https://www.proxmox.com/de/proxmox-mail-gateway Anti Spam Gateway
 
-### Wordpress
-* https://www.wordfence.com/ security pluging / buddypress social plugin
-* pagebuilder https://de.wordpress.org/plugins/wr-pagebuilder/ Drag and Drop page builder with Bootstrap-alike elements like Carousel, Slider, https://visualcomposer.io/
-* https://wp-sync-db.github.io/ opensource-version of https://de.wordpress.org/plugins/wp-migrate-db/ Move Wordpress-DB to other server
-* https://de.wordpress.org/plugins/wordpress-seo/ SEO-Optimizer
-* https://de.wordpress.org/plugins/wp-database-backup/ Automatic DB-Export
-* https://de.wordpress.org/plugins/w3-total-cache/ Cache
-* https://wordpress.org/plugins/content-aware-sidebars/ Content aware sidebars
-* https://de.wordpress.org/plugins/search/managewp/ Multi-Installation-Tool (distribute Plugins) and joint update: Managewp
-* https://de.wordpress.org/plugins/qtranslate-x/ Translate contents 
-* https://de.wordpress.org/plugins/nextgen-gallery/ Gallery
-* https://de.wordpress.org/plugins/autodescription/ The SEO Framework
-* https://wpbean.com/product/wpb-filterable-portfolio/ Filterbares Portfolio
-* https://de.wordpress.org/plugins/content-aware-sidebars/ Content aware sidebars
-* Themes e.g. : https://de.wordpress.org/themes/onepress/ and https://de.wordpress.org/themes/anderson-lite/
 
 ### Document management
    * Alfresco
