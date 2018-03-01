@@ -101,7 +101,6 @@ Curated list of good software resources, which are open source or free (like in 
    * API test tool Postman https://www.getpostman.com Insomnia https://insomnia.rest/
    * Apache Directory Studio http://directory.apache.org/studio/ 
    * SOAP UI, Tool zum Absetzen von SOAP-Anfragen http://sourceforge.net/projects/soapui/files/
-   * Exception tracker (noch nicht benutzt): https://github.com/getsentry/sentry
    * Virtual maschines: http://www.virtualbox.org/wiki/Downloads (donwload the open source edition, linux), http://sourceforge.net/projects/vboxwin32/ 
    * java tool db refactoring/db versioning http://www.liquibase.org/ (windows)
    * Collaborative Editor: http://gobby.0x539.de/trac/
@@ -231,7 +230,7 @@ Curated list of good software resources, which are open source or free (like in 
 
 ## Server based
 
-### BI and Big data
+### BI and Big data (server based)
 
  * Open Source BI http://community.pentaho.com/ Kettle automated and conditional conversion
  * Mysql-spalten/memorybasierte database https://www.infobright.org/ 
@@ -240,7 +239,7 @@ Curated list of good software resources, which are open source or free (like in 
  * MySQL profiler https://www.jetprofiler.com/, mysql-cluster http://galeracluster.com/
  * MySQL DataLoader-Tool/Migration von MS SQL/Synchronisation of databases http://www.dbload.com/
  * MySQL Change Data Capture (CDC) https://github.com/whitesock/open-replicator
-### GIS 
+### GIS (server based)
    * coordinate database for german ZIP codes http://opengeodb.giswiki.org/wiki/OpenGeoDB ( s.a. http://www.kompf.de/gps/distcalc.html)
    * Free maps http://www.openstreetmap.org
    * Free City names/places/coordinates http://www.geonames.org/
@@ -259,13 +258,13 @@ Curated list of good software resources, which are open source or free (like in 
    * XML-file with country information http://jmatchparser.sourceforge.net/factbook/
  
 
-### Forms 
+### Forms (server based)
   * conventional https://www.typeform.com/ 
   * live e.g. during conferences http://www.pollev.com (free?)
   * realtime live wiki / collaborative editor https://spacepads.de/, http://etherpad.org/ 
  
 
-### Libraries
+### Libraries (server based)
 
  * HTML-Editors and File Browser
     * CKEditor http://ckeditor.com/
@@ -312,17 +311,17 @@ Curated list of good software resources, which are open source or free (like in 
   * Jquery Mobile 
 
 
-### Server based system tools
+### Server based system tools (server based)
 * https://www.proxmox.com/de/ Virtualization server (VMware ESXI open Source alternative)
 * https://www.proxmox.com/de/proxmox-mail-gateway Anti Spam Gateway
 
 
-### Document management
+### Document management (server based)
    * Alfresco
    * Resourcespace (Digital Asset Management) http://www.resourcespace.org/
    * Seafile (dropbox-alternative)
    * https://mayan.readthedocs.io/en/latest/, https://github.com/danielquinn/paperless, https://github.com/openpaperwork/paperwork
-### Documentation management
+### Documentation management (server based)
    * http://doc-book.sourceforge.net/homepage/
    * living style guide bspw. https://sourcejs.com/ oder https://trulia.github.io/hologram/
    * webodf
@@ -331,17 +330,17 @@ Curated list of good software resources, which are open source or free (like in 
    * https://github.com/devo-ps/carte
    * https://github.com/tripit/slate
    * http://sphinx-doc.org/
-### Wiki
+### Wiki (server based)
    * Enterprise Mediawiki fork http://de.bluespice.com/produkte/bluespice-free/download/
-### Discussion
+### Discussion (server based)
    * http://www.discourse.org/, e.g. discuss.atom.io
-### Webmail
+### Webmail (server based)
 * Kolab
 * Open Xchange
 * Roundcube
 * Squirrelmail
 
-### File-based/Static CMS: 
+### File-based/Static CMS (server based)
 
 * Kirby http://getkirby.com/ 
 * Hugo https://gohugo.io/, 
@@ -352,7 +351,7 @@ Curated list of good software resources, which are open source or free (like in 
 * https://getstatik.com/, 
 * list https://staticsitegenerators.net/, 
 
-### Open source online shop systems: 
+### Open source online shop systems (server based) 
 * http://www.oscommerce.de 
 * magento http://www.inmedias.de/P/Magento/
 * http://www.shopware.de/
@@ -366,13 +365,17 @@ Curated list of good software resources, which are open source or free (like in 
 * http://virtuemart.net/ (Joomla Shop Modul)
 * http://www.typo3-macher.de/xtcommerce.html (Typo3 modul)
 * http://www.ubercart.org/ (Drupal modul)
-### E-learning
+
+### E-learning (server based)
 * Docebo, http://www.docebo.org/
 * Moodle http://moodle.de/
- 
 
+### Development tools (server based)
+* Source code styler https://github.com/mikedugan/StyleCI
+* Exception tracker (noch nicht benutzt): https://github.com/getsentry/sentry
+* Eclipse Che Cloud IDE https://www.eclipse.org/che/
 
-### Obscure/Rarely used
+### Obscure/Rarely used (server based)
 
  * https://wekan.github.io/ open source kanban
  * whistleblower-platform https://securedrop.org/
