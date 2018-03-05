@@ -138,6 +138,7 @@ Curated list of good software resources, which are open source or free (like in 
 * https://de.wordpress.org/plugins/wordpress-seo/ SEO-Optimizer
 * https://de.wordpress.org/plugins/wp-database-backup/ Automatic DB-Export
 * https://de.wordpress.org/plugins/w3-total-cache/ Cache
+* Search: https://de.wordpress.org/plugins/relevanssi/ or https://searchwp.com/
 * https://wordpress.org/plugins/content-aware-sidebars/ Content aware sidebars
 * https://de.wordpress.org/plugins/search/managewp/ Multi-Installation-Tool (distribute Plugins) and joint update: Managewp
 * https://de.wordpress.org/plugins/qtranslate-x/ Translate contents 
