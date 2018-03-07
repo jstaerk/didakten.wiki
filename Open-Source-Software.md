@@ -146,6 +146,7 @@ Curated list of good software resources, which are open source or free (like in 
 * https://de.wordpress.org/plugins/autodescription/ The SEO Framework
 * https://wpbean.com/product/wpb-filterable-portfolio/ Filterbares Portfolio
 * https://de.wordpress.org/plugins/content-aware-sidebars/ Content aware sidebars
+* https://de.wordpress.org/plugins/all-in-one-wp-security-and-firewall/ Security
 * Themes e.g. : https://de.wordpress.org/themes/onepress/ and https://de.wordpress.org/themes/anderson-lite/
 
 
