@@ -37,7 +37,7 @@ Caution: Some sites may provide mixed content, watch the license
  * http://www.oswd.org/
  * http://www.openwebdesign.org/
  * Bootstrap-Templates http://bootswatch.com/ ,  http://startbootstrap.com/
- * Wordpress-Framework/Boilerplate https://roots.io/ bedrock, https://assely.org/
+ * Wordpress-Framework/Boilerplate https://roots.io/ bedrock, https://assely.org/, https://framework.themosis.com/
 
 ## Plugins, Libraries
 ### JQuery Plugins
