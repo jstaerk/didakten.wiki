@@ -128,7 +128,8 @@ Curated list of good software resources, which are open source or free (like in 
    * Monaserver RTMP server http://www.monaserver.ovh/
 
 
-### Password vaults
+### Password vaults (for teams)
+   * https://bitwarden.com/
    * https://www.passwordstore.org/ 
    * https://www.vaultproject.io/, 
    * http://www.vaultier.org/, 
