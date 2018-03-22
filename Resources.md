@@ -54,6 +54,7 @@ Caution: Some sites may provide mixed content, watch the license
 * Zoom: http://www.elevateweb.co.uk/image-zoom, Scroll magic: http://scrollmagic.io/ 
 * Reveal when scrolling https://github.com/matthieua/WOW
 * Filter & sort layouts https://isotope.metafizzy.co/
+* Hand drawn lookalike charts http://roughjs.com/
 ### Bootstrap Plugins
 * Date Range Picker http://www.daterangepicker.com/ 
 * Treeview http://jonmiles.github.io/bootstrap-treeview/ bzw. https://github.com/jonmiles/bootstrap-treeview,
