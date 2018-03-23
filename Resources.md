@@ -51,6 +51,7 @@ Caution: Some sites may provide mixed content, watch the license
 * Miscellaneous https://github.com/ivoviz/feedback , 
 * video player http://jplayer.org/, 
 * 360° product viewer http://www.360slider.com/
+* 360° panorama viewer http://www.marzipano.net/
 * Tree/Hierachy https://www.jstree.com/, https://cookieconsent.insites.com/. 
 * Zoom: http://www.elevateweb.co.uk/image-zoom, Scroll magic: http://scrollmagic.io/ 
 * Reveal when scrolling https://github.com/matthieua/WOW
