@@ -50,6 +50,7 @@ Caution: Some sites may provide mixed content, watch the license
 * Galleries: FancyBox2 http://fancyapps.com/fancybox/ 
 * Miscellaneous https://github.com/ivoviz/feedback , 
 * video player http://jplayer.org/, 
+* 360° product viewer http://www.360slider.com/
 * Tree/Hierachy https://www.jstree.com/, https://cookieconsent.insites.com/. 
 * Zoom: http://www.elevateweb.co.uk/image-zoom, Scroll magic: http://scrollmagic.io/ 
 * Reveal when scrolling https://github.com/matthieua/WOW
