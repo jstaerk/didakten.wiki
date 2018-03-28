@@ -72,7 +72,7 @@ Caution: Some sites may provide mixed content, watch the license
 * https://de.wordpress.org/plugins/w3-total-cache/ Cache
 * Search: https://de.wordpress.org/plugins/relevanssi/ or https://searchwp.com/
 * https://wordpress.org/plugins/content-aware-sidebars/ Content aware sidebars
-* https://de.wordpress.org/plugins/search/managewp/ Multi-Installation-Tool (distribute Plugins) and joint update: Managewp
+* https://github.com/mainwp/mainwp Site management and joint update s.a. (kommerziell?) https://de.wordpress.org/plugins/search/managewp/ Multi-Installation-Tool (distribute Plugins)
 * https://de.wordpress.org/plugins/qtranslate-x/ Translate contents 
 * https://de.wordpress.org/plugins/nextgen-gallery/ Gallery
 * https://de.wordpress.org/plugins/autodescription/ The SEO Framework
