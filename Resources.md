@@ -50,7 +50,7 @@ Caution: Some sites may provide mixed content, watch the license
 * Galleries: FancyBox2 http://fancyapps.com/fancybox/ 
 * Miscellaneous https://github.com/ivoviz/feedback , 
 * video player http://jplayer.org/, 
-* 360° product viewer http://www.360slider.com/
+* 360° product viewer http://www.360slider.com/, Spin360 https://github.com/easyw/spin360 = http://spritespin.ginie.eu/
 * 360° panorama viewer http://www.marzipano.net/
 * Tree/Hierachy https://www.jstree.com/, https://cookieconsent.insites.com/. 
 * Zoom: http://www.elevateweb.co.uk/image-zoom, Scroll magic: http://scrollmagic.io/ 
