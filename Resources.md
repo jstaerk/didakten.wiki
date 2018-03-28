@@ -68,7 +68,7 @@ Caution: Some sites may provide mixed content, watch the license
 * pagebuilder https://de.wordpress.org/plugins/wr-pagebuilder/ Drag and Drop page builder with Bootstrap-alike elements like Carousel, Slider, https://visualcomposer.io/
 * https://wp-sync-db.github.io/ opensource-version of https://de.wordpress.org/plugins/wp-migrate-db/ Move Wordpress-DB to other server
 * https://de.wordpress.org/plugins/wordpress-seo/ SEO-Optimizer
-* https://de.wordpress.org/plugins/wp-database-backup/ Automatic DB-Export
+* https://de.wordpress.org/plugins/updraftplus Automatic Backup
 * https://de.wordpress.org/plugins/w3-total-cache/ Cache
 * Search: https://de.wordpress.org/plugins/relevanssi/ or https://searchwp.com/
 * https://wordpress.org/plugins/content-aware-sidebars/ Content aware sidebars
