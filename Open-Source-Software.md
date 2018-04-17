@@ -300,7 +300,7 @@ Curated list of good software resources, which are open source or free (like in 
 ### Wiki (server based)
    * Enterprise Mediawiki fork http://de.bluespice.com/produkte/bluespice-free/download/
 ### Discussion (server based)
-   * http://www.discourse.org/, e.g. discuss.atom.io
+   * http://www.discourse.org/, e.g. discuss.atom.io, https://esotalk.org/
 ### Webmail (server based)
 * Kolab
 * Open Xchange
