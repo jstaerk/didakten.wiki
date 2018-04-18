@@ -18,13 +18,14 @@ Curated list of good software resources, which are open source or free (like in 
    * Assimp (3d model converter)
 
 ### Business, Office, Banking, Resource planning
-   * Fakturama https://www.fakturama.info/
+ * Fakturama https://www.fakturama.info/
  * http://de.openoffice.org and Office-Teamwork/Collaboration/Filesharing http://www.teamdrive.net/
  * http://www.gnuaccounting.org
  * Time tracker: Task coach z.B. von http://www.taskcoach.org, http://www.getklok.com/
  * DTP: Scribus http://www.scribus.net
  * Java fat client+java applet resource planner http://rapla.org/
  * Hibiscus online banking http://www.willuhn.de/products/hibiscus/
+ * Collaborative https://www.humhub.org/
 
 ### PIM, Mindmaps, PDF and productivity
  * Mind maps: Open Source Freemind http://freemind.sourceforge.net/wiki/index.php/Main_Page Freeware http://www.xmind.net/ . Online: http://www.mindmup.com
