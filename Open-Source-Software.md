@@ -79,6 +79,7 @@ Curated list of good software resources, which are open source or free (like in 
 
 ### Development
    * Visual Studio Code https://code.visualstudio.com/download
+   * Gitup (mac only) http://gitup.co/
    * IDE Eclipse, Eclipse/PDT https://eclipse.org/pdt/ online https://eclipse.org/che/ and PDT Extensions http://p2.pdt-extensions.org/
    * PAW (kommerziell): Mac REST API Client https://luckymarmot.com/paw
    * PHPUnit/Selenium/PhantomJS
