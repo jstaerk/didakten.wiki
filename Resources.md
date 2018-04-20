@@ -114,6 +114,8 @@ Caution: Some sites may provide mixed content, watch the license
 ## Music, Sound
  * http://www.freemusicarchive.org
  * http://www.freesound.org
+ * http://www.jamendo.com
+ * https://incompetech.com/music/royalty-free/music.html
 
 ## 3D, VR, AR
  * http://www.thingiverse.com
