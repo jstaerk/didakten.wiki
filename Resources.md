@@ -40,6 +40,9 @@ Caution: Some sites may provide mixed content, watch the license
  * Wordpress-Framework/Boilerplate https://roots.io/ bedrock, https://assely.org/, https://framework.themosis.com/
 
 ## Plugins, Libraries
+### PHP Libraries
+* http://php-di.org, see also https://github.com/mikedfunk/php-di-example
+* monolog/monolog
 ### JQuery Plugins
 * http://datatables.net for tables/pagination etc tablesorter from http://mottie.github.io/tablesorter/
 * multiple-select/tagging http://harvesthq.github.io/chosen/ or (better) http://ivaynberg.github.io/select2/, 
