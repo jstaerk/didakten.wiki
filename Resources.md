@@ -39,6 +39,8 @@ Caution: Some sites may provide mixed content, watch the license
  * Bootstrap-Templates http://bootswatch.com/ ,  http://startbootstrap.com/
  * Wordpress-Framework/Boilerplate https://roots.io/ bedrock, https://assely.org/, https://framework.themosis.com/
 
+## Developer resources
+* https://caniuse.com/
 ## Plugins, Libraries
 ### PHP Libraries
 * http://php-di.org, see also https://github.com/mikedfunk/php-di-example
