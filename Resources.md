@@ -113,6 +113,7 @@ Caution: Some sites may provide mixed content, watch the license
  * http://tango.freedesktop.org/Tango_Desktop_Project (PD)
  * http://raphaeljs.com/icons/
  * https://feathericons.com/
+ * https://material.io/icons/
  * https://fortawesome.github.io/Font-Awesome/
  * http://www.androidicons.com/
 
