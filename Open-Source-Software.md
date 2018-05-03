@@ -154,6 +154,9 @@ Curated list of good software resources, which are open source or free (like in 
    * GPG/Enigmail for encrypted email communication: gpg4win.com, enigmail TB 64 bit outlook plugin https://github.com/dejavusecurity/OutlookPrivacyPlugin
    * Keepass http://www.keepass.info/ password management and -generator. Server based: https://www.manageengine.com/products/passwordmanagerpro/ only web-client http://www.passwordsafe.de win server/clients only
    * fwbuilder: Firewall-configuration utility http://www.fwbuilder.org/
+### Sound
+   * https://www.audacityteam.org/ Open Source Sound Editor
+   * Voicemeeter/banana (Donationware only): Good mixer for Windows https://www.vb-audio.com/Voicemeeter/banana.htm
 
 ### System Tools
    * X Server:  https://sourceforge.net/projects/vcxsrv/ https://sourceforge.net/projects/xming/
