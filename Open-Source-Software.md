@@ -81,6 +81,7 @@ Curated list of good software resources, which are open source or free (like in 
 ### Development
    * Visual Studio Code https://code.visualstudio.com/download
    * Gitup (mac only) http://gitup.co/
+   * https://cruise.eecs.uottawa.ca/umple/ UML to source code
    * IDE Eclipse, Eclipse/PDT https://eclipse.org/pdt/ online https://eclipse.org/che/ and PDT Extensions http://p2.pdt-extensions.org/
    * PAW (kommerziell): Mac REST API Client https://luckymarmot.com/paw
    * PHPUnit/Selenium/PhantomJS
@@ -158,6 +159,12 @@ Curated list of good software resources, which are open source or free (like in 
    * https://www.audacityteam.org/ Open Source Sound Editor
    * Voicemeeter/banana (Donationware only): Good mixer for Windows https://www.vb-audio.com/Voicemeeter/banana.htm
    * http://overtone.github.io/ programming language for music
+
+### Communication
+   * https://www.thunderbird.net/ Email client
+   * https://matrix.org/ XMPP alternative chat protocol, e.g. http://riot.im for web chat
+   * Web chat: http://www.phpfreechat.net Slack konkurrenten: http.//www.zulip.org , http://Mattermost.org, http://rocket.chat, http://getkandan.com/, https://github.com/keybase/client
+
 
 ### System Tools
    * X Server:  https://sourceforge.net/projects/vcxsrv/ https://sourceforge.net/projects/xming/
@@ -355,7 +362,6 @@ Curated list of good software resources, which are open source or free (like in 
  * whistleblower-platform https://securedrop.org/
  * Heritrix/wayback machine server based internet page archival
 
- * Web chat: http://www.phpfreechat.net Slack konkurrenten: http.//www.zulip.org , http://Mattermost.org, http://rocket.chat, http://getkandan.com/, https://github.com/keybase/client
  * Thera-Pi Open Source ERP for physiotherapy http://www.thera-pi.org/
  * Ulteo open virtual desktop terminalserver with app sandbox and web interface http://www.ulteo.com/home/en/ovdi/openvirtualdesktop?autolang=en
  * x2go terminal server with linux- windows, mac and thin clients http://www.x2go.org
