@@ -120,6 +120,7 @@ Curated list of good software resources, which are open source or free (like in 
 ### Multimedia
    * Video player: vlc, http://www.videolan.org
    * (windows) XMedia Recode (more stable than media coder) http://www.xmedia-recode.de/download.html
+   * https://handbrake.fr/ another Video encoder/transcoder
    * (windows) GUI media media coder http://www.mediacoderhq.com/
    * (windows) primitive encoder: http://winff.org
    * Video converter, supports webm: http://www.mirovideoconverter.com/
