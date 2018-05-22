@@ -141,3 +141,7 @@ Caution: Some sites may provide mixed content, watch the license
  * https://www.awwwards.com/
  * http://www.uitemple.com/
  * https://uimovement.com/
+
+## Other people's lists
+ * https://github.com/Kavex/GameDev-Resources
+ * https://github.com/Ibuprogames/gamedev-resources
