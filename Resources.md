@@ -63,6 +63,10 @@ Caution: Some sites may provide mixed content, watch the license
 * Reveal when scrolling https://github.com/matthieua/WOW
 * Filter & sort layouts https://isotope.metafizzy.co/
 * Hand drawn lookalike charts http://roughjs.com/
+### Javascript libraries
+* http://www.cannonjs.org/ Javascript Physics engine
+* https://threejs.org/ Javascript WebGL engine
+* https://aframe.io/ ThreeJS scene graph for AR and VR
 ### Bootstrap Plugins
 * Date Range Picker http://www.daterangepicker.com/ 
 * Treeview http://jonmiles.github.io/bootstrap-treeview/ bzw. https://github.com/jonmiles/bootstrap-treeview,
