@@ -165,7 +165,7 @@ Curated list of good software resources, which are open source or free (like in 
    * https://www.thunderbird.net/ Email client
    * https://matrix.org/ XMPP alternative chat protocol, e.g. http://riot.im for web chat
    * Web chat: http://www.phpfreechat.net Slack konkurrenten: http.//www.zulip.org , http://Mattermost.org, http://rocket.chat, http://getkandan.com/, https://github.com/keybase/client
-   * https://sourceforge.net/projects/dukto/ Dukto R6 LAN transfer files to multiple clients
+   * http://www.msec.it/blog/?page_id=11 Dukto R6 LAN transfer files to multiple clients
 
 
 ### System Tools
