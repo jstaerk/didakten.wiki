@@ -227,6 +227,7 @@ Curated list of good software resources, which are open source or free (like in 
    * Free City names/places/coordinates http://www.geonames.org/
    * Map relief als SVG http://ow.ly/qa4cu
    * Geo IP Database http://www.maxmind.com/app/geolitecity 
+   * QMapShack openstreetmap offline client (QLandkarteGT successor) https://bitbucket.org/maproom/qmapshack/
    * Vektors http://www.naturalearthdata.com/
    * Vektors Europe http://www.eurogeographics.org/
    * https://www.mapbox.com/tilemill/ Application to edit maps
