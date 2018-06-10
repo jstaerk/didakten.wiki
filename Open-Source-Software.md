@@ -33,6 +33,7 @@ Curated list of good software resources, which are open source or free (like in 
  * DMS: http://www.steuertipps.de/lp/belegmanager 
  * Free PDF printer: http://www.pdfforge.org/pdfcreator
  * PDF helper tool (cut/merge PDFs pagewise): http://www.pdfsam.org
+ * PDF booklet/magazine creator http://pdfbooklet.sourceforge.net/
  * taxbird, http://www.taxbird.de/, only USt and LSt.
  
 ### Education
