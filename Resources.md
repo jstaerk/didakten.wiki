@@ -46,6 +46,11 @@ Caution: Some sites may provide mixed content, watch the license
 ### PHP Libraries
 * http://php-di.org, see also https://github.com/mikedfunk/php-di-example
 * monolog/monolog
+### Node Libraries
+* Process managers
+  * https://github.com/foreverjs/forever
+  * https://pm2.io/
+  * http://strong-pm.io/
 ### JQuery Plugins
 * http://datatables.net for tables/pagination etc tablesorter from http://mottie.github.io/tablesorter/
 * multiple-select/tagging http://harvesthq.github.io/chosen/ or (better) http://ivaynberg.github.io/select2/, 
