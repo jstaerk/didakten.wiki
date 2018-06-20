@@ -78,7 +78,7 @@ Caution: Some sites may provide mixed content, watch the license
 * Notification / alert messages http://bootstrap-notify.remabledesigns.com/ 
 * Multi-select https://github.com/davidstutz/bootstrap-multiselect, 
 * Wizard https://github.com/VinceG/twitter-bootstrap-wizard scrollspy:eingebaut
-* Admin panel https://tabler.github.io/
+* Admin panel https://tabler.github.io/ https://github.com/mohd-isa/carbon
 ### Wordpress Plugins
 * https://www.wordfence.com/ security pluging / buddypress social plugin
 * pagebuilder https://de.wordpress.org/plugins/wr-pagebuilder/ Drag and Drop page builder with Bootstrap-alike elements like Carousel, Slider, https://visualcomposer.io/
