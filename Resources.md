@@ -42,6 +42,7 @@ Caution: Some sites may provide mixed content, watch the license
 ## Developer resources
 * https://caniuse.com/
 * https://libraries.io/ Library search engine
+* https://github.com/kriswallsmith/assetic PHP asset (javascript/css) file management library
 ## Plugins, Libraries
 ### PHP Libraries
 * http://php-di.org, see also https://github.com/mikedfunk/php-di-example
