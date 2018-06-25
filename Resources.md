@@ -1,4 +1,4 @@
-Resources for free and open source "things that can be used for free on homepages" or in other software like games.
+Resources for free and open source "things that can be used for free on homepages" or in other software like game
 
 Caution: Some sites may provide mixed content, watch the license
 
@@ -102,6 +102,7 @@ Caution: Some sites may provide mixed content, watch the license
 
 ## Vectors/Cliparts 
  * http://www.openclipart.org Public domain SVG files
+ * https://github.com/benhodgson/markedup-svg-worldmap SVG World Map
 ## Fonts
  * https://www.fontsquirrel.com/
  * http://www.openfontlibrary.org
