@@ -360,6 +360,7 @@ Curated list of good software resources, which are open source or free (like in 
 * Source code styler https://github.com/mikedugan/StyleCI
 * Exception tracker (noch nicht benutzt): https://github.com/getsentry/sentry
 * Eclipse Che Cloud IDE https://www.eclipse.org/che/
+* Zanata web based translation platform (similar to transifex, but FOSS?) https://github.com/zanata/zanata-platform
 
 ### Obscure/Rarely used (server based)
 
