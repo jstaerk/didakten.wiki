@@ -37,7 +37,7 @@ Curated list of good software resources, which are open source or free (like in 
  * taxbird, http://www.taxbird.de/, only USt and LSt.
  
 ### Education
- * VLC-based teacher/student PC remote control https://github.com/veyon
+ * VLC-based teacher/student PC remote control https://github.com/veyon or linux only http://www.epoptes.org/
  * https://www.geogebra.org Open source interactive geography graphics
 
 ### Internet / Networking
