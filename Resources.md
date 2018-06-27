@@ -36,6 +36,11 @@ Caution: Some sites may provide mixed content, watch the license
  * https://templated.co/
  * http://www.oswd.org/
  * http://www.openwebdesign.org/
+ * Frontend-"Boilerplate"-Frameworks: 
+  * https://getbootstrap.com/
+  * https://foundation.zurb.com/
+  * https://getuikit.com/
+  * http://getskeleton.com/
  * Bootstrap-Templates http://bootswatch.com/ ,  http://startbootstrap.com/
  * Wordpress-Framework/Boilerplate https://roots.io/ bedrock, https://assely.org/, https://framework.themosis.com/
 
