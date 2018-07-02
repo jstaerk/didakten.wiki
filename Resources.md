@@ -27,6 +27,7 @@ Caution: Some sites may provide mixed content, watch the license
  * http://magdeleine.co/
  * http://commons.wikimedia.org/wiki/Hauptseite
  * https://www.toptal.com/designers/subtlepatterns/ (nur Hintergründe)
+ * https://www.freepik.com/
 
 ## Videos
  * https://videos.pexels.com/
