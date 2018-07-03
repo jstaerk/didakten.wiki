@@ -188,7 +188,6 @@ Curated list of good software resources, which are open source or free (like in 
    * Bundle download and installer https://ninite.com/
    * Synergy, software KM switch http://synergy-foss.org/
    * peer-to-peer file sync https://syncthing.net/ 
-   * Nagios-Konfiguration/Webinterface: centreon . Nagios Status Monitor https://nagstamon.ifw-dresden.de/
    * Boot repair iso http://sourceforge.net/p/boot-repair-cd/home/Home/
    * WinAudit, Hardware components list/inventory https://winaudit.codeplex.com/
    * (windows) deleted file recovery  http://www.piriform.com/recuva/download (alternative http://www.cgsecurity.org/wiki/PhotoRec_DE?)
@@ -299,7 +298,9 @@ Curated list of good software resources, which are open source or free (like in 
 ### Server based system tools (server based)
 * https://www.proxmox.com/de/ Virtualization server (VMware ESXI open Source alternative)
 * https://www.proxmox.com/de/proxmox-mail-gateway Anti Spam Gateway
-
+* Monitoring: https://www.nagios.org/, https://www.zabbix.com/ or https://prometheus.io/
+* Nagios-Configuration/Webinterface: centreon . Nagios Status Monitor https://nagstamon.ifw-dresden.de/
+   
 
 ### Document management (server based)
    * Alfresco
