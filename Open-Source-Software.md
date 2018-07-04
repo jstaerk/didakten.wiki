@@ -320,11 +320,13 @@ Curated list of good software resources, which are open source or free (like in 
    * Enterprise Mediawiki fork http://de.bluespice.com/produkte/bluespice-free/download/
 ### Discussion (server based)
    * http://www.discourse.org/, e.g. discuss.atom.io, https://esotalk.org/
-### Webmail (server based)
-* Kolab
-* Open Xchange
-* Roundcube
-* Squirrelmail
+### Mail (server based)
+* Kolab Groupware
+* Open Xchange Groupware
+* Roundcube Webmailer
+* Squirrelmail  Webmailer
+* Mailcow mail server bundle
+* Iredmail mail server bundle 
 
 ### File-based/Static CMS (server based)
 
