@@ -308,14 +308,15 @@ Curated list of good software resources, which are open source or free (like in 
    * Seafile (dropbox-alternative)
    * https://mayan.readthedocs.io/en/latest/, https://github.com/danielquinn/paperless, https://github.com/openpaperwork/paperwork
 ### Documentation management (server based)
+   * https://atlas.oreilly.com/ collaborative publishing platform
    * http://doc-book.sourceforge.net/homepage/
    * living style guide bspw. https://sourcejs.com/ oder https://trulia.github.io/hologram/
    * webodf
    * readthedocs.org
    * https://github.com/cloudfoundry-incubator/bookbinder running middleman (kirby ähnlich?)
-   * https://github.com/devo-ps/carte
-   * https://github.com/tripit/slate
-   * http://sphinx-doc.org/
+   * https://github.com/devo-ps/carte API documentation
+   * https://github.com/tripit/slate API documentation
+   * http://sphinx-doc.org/ documentation
 ### Wiki (server based)
    * Enterprise Mediawiki fork http://de.bluespice.com/produkte/bluespice-free/download/
 ### Discussion (server based)
