@@ -308,7 +308,6 @@ Curated list of good software resources, which are open source or free (like in 
    * Seafile (dropbox-alternative)
    * https://mayan.readthedocs.io/en/latest/, https://github.com/danielquinn/paperless, https://github.com/openpaperwork/paperwork
 ### Documentation management (server based)
-   * https://atlas.oreilly.com/ collaborative publishing platform
    * http://doc-book.sourceforge.net/homepage/
    * living style guide bspw. https://sourcejs.com/ oder https://trulia.github.io/hologram/
    * webodf
@@ -361,7 +360,7 @@ Curated list of good software resources, which are open source or free (like in 
 * Open source automated web assessment https://github.com/openHPI/codeocean
 
 ### Development tools (server based)
-* Source code styler https://github.com/mikedugan/StyleCI
+* Source code styler / coding standards enforcer https://github.com/mikedugan/StyleCI
 * Exception tracker (noch nicht benutzt): https://github.com/getsentry/sentry
 * Eclipse Che Cloud IDE https://www.eclipse.org/che/
 * Zanata web based translation platform (similar to transifex, but FOSS?) https://github.com/zanata/zanata-platform
