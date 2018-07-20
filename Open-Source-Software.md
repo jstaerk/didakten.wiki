@@ -264,7 +264,7 @@ Curated list of good software resources, which are open source or free (like in 
  * Open-Source-Pastebin https://privatebin.info/
  * Javascript Password Strength https://blogs.dropbox.com/tech/2012/04/zxcvbn-realistic-password-strength-estimation/
  * Monolog PHP logger https://github.com/Seldaek/monolog
- * Charts: https://d3js.org/, http://canvasjs.com/ (kommerziell)
+ * Charts: https://d3js.org/, d3js based https://plot.ly/, plot.ly based scientific data plots/charts: http://jupyter.org/, http://canvasjs.com/ (kommerziell),  
  * Java: Spring boot, jhipster, http://www.dropwizard.io/
  * Bibliotheken vergleichen https://php.libhunt.com/
  * Dateibrowser / Ajax explorer / https://pydio.com/ http://sourceforge.net/projects/ajaxplorer/
