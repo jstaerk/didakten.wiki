@@ -300,6 +300,7 @@ Curated list of good software resources, which are open source or free (like in 
 * https://www.proxmox.com/de/proxmox-mail-gateway Anti Spam Gateway
 * Monitoring: https://www.nagios.org/, https://www.zabbix.com/ or https://prometheus.io/
 * Nagios-Configuration/Webinterface: centreon . Nagios Status Monitor https://nagstamon.ifw-dresden.de/
+* https://wazuh.com/ central intrusion detection for https://www.ossec.net/
    
 
 ### Document management (server based)
