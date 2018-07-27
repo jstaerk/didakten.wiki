@@ -359,7 +359,7 @@ Curated list of good software resources, which are open source or free (like in 
 ### E-learning (server based)
 * Docebo, http://www.docebo.org/
 * Moodle http://moodle.de/
-* Open source automated web assessment https://github.com/openHPI/codeocean
+* Open source automated web assessment https://github.com/openHPI/codeocean , https://github.com/p2pu/lernanta
 
 ### Development tools (server based)
 * Source code styler / coding standards enforcer https://github.com/mikedugan/StyleCI
