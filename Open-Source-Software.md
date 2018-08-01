@@ -389,6 +389,7 @@ Curated list of good software resources, which are open source or free (like in 
  * Regular expression Test-Tool: http://www.gskinner.com/RegExr/
  * Make http requests http://hurl.it Get http requests: http://requestb.in/
  * Inspect HTTP Requests http://requestb.in
+ * Videoconferencing WebRTC Hubl.in https://hubl.in/ Appear.in https://appear.in/ https://demo.bigbluebutton.org/
  * JSON formatter and tester: http://jsonformatter.curiousconcept.com/
  * HTML validierer http://validator.w3.org/
  * RSS validierer http://validator.w3.org/feed/
