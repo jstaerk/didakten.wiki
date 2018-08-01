@@ -66,6 +66,7 @@ Caution: Some sites may provide mixed content, watch the license
 * multiple-select/tagging http://harvesthq.github.io/chosen/ or (better) http://ivaynberg.github.io/select2/, 
 * datepicker https://plugins.jquery.com/filthypillow/,  
 * Uploader:  Uploader: http://www.dropzonejs.com/ 
+* Zoomable images https://openseadragon.github.io/ https://storymap.knightlab.com/gigapixel/
 * Carousel/Slider http://kenwheeler.github.io/slick/ or https://flickity.metafizzy.co/, 
 * Form validator: http://parsleyjs.org/, 
 * Galleries: FancyBox2 http://fancyapps.com/fancybox/ 
