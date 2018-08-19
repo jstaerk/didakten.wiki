@@ -28,6 +28,7 @@ Caution: Some sites may provide mixed content, watch the license
  * http://commons.wikimedia.org/wiki/Hauptseite
  * https://www.toptal.com/designers/subtlepatterns/ (nur Hintergründe)
  * https://www.freepik.com/
+ * https://www.freepngimg.com/
 
 ## Videos
  * https://videos.pexels.com/
