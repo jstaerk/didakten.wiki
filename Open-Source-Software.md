@@ -375,6 +375,7 @@ Curated list of good software resources, which are open source or free (like in 
  * whistleblower-platform https://securedrop.org/
  * Heritrix/wayback machine server based internet page archival
  * http://frab.github.io/frab/ Conference management system
+ * https://github.com/voc/voctoweb media.ccc.de conference video recording software
 
  * Thera-Pi Open Source ERP for physiotherapy http://www.thera-pi.org/
  * Ulteo open virtual desktop terminalserver with app sandbox and web interface http://www.ulteo.com/home/en/ovdi/openvirtualdesktop?autolang=en
