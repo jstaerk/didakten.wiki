@@ -52,6 +52,8 @@ Caution: Some sites may provide mixed content, watch the license
 * https://github.com/kriswallsmith/assetic PHP asset (javascript/css) file management library
 * German page on how to calculate various checksums http://www.pruefziffernberechnung.de/
 * https://www.freecodecamp.org/ ?
+* Captcha Email addresses https://spamty.eu
+* Captcha everything else https://www.google.com/recaptcha/intro/v3beta.html
 ## Plugins, Libraries
 ### PHP Libraries
 * http://php-di.org, see also https://github.com/mikedfunk/php-di-example
