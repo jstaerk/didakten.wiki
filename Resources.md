@@ -84,6 +84,7 @@ Caution: Some sites may provide mixed content, watch the license
 * Filter & sort layouts https://isotope.metafizzy.co/
 * Hand drawn lookalike charts http://roughjs.com/
 ### Javascript libraries
+* create, load and edit SVGs: http://snapsvg.io/ (just to create SVGs http://svgjs.com/ is sufficient) 
 * http://www.cannonjs.org/ Javascript Physics engine
 * https://threejs.org/ Javascript WebGL engine
 * https://aframe.io/ ThreeJS scene graph for AR and VR
