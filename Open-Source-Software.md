@@ -375,7 +375,7 @@ Curated list of good software resources, which are open source or free (like in 
  * https://wekan.github.io/ open source kanban
  * whistleblower-platform https://securedrop.org/
  * Heritrix/wayback machine server based internet page archival
- * http://frab.github.io/frab/ Conference management system
+ * Conference management system http://frab.github.io/frab/ and https://github.com/nevs/pentabarf  
  * https://github.com/voc/voctoweb and https://github.com/voc/voctomix media.ccc.de conference video recording software
 
  * Thera-Pi Open Source ERP for physiotherapy http://www.thera-pi.org/
