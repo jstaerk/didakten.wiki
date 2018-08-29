@@ -44,8 +44,7 @@ Caution: Some sites may provide mixed content, watch the license
    * https://getuikit.com/
    * http://getskeleton.com/
  * Bootstrap-Templates http://bootswatch.com/ ,  http://startbootstrap.com/
- * Wordpress-Framework/Boilerplate https://roots.io/ bedrock, https://assely.org/, https://framework.themosis.com/
-
+ 
 ## Developer resources
 * https://caniuse.com/
 * https://libraries.io/ Library search engine
@@ -96,6 +95,8 @@ Caution: Some sites may provide mixed content, watch the license
 * Wizard https://github.com/VinceG/twitter-bootstrap-wizard scrollspy:eingebaut
 * Admin panel https://tabler.github.io/ https://github.com/mohd-isa/carbon
 ### Wordpress Plugins
+* Wordpress-Framework/Boilerplate https://roots.io/ bedrock, https://assely.org/, https://framework.themosis.com/
+* https://www.advancedcustomfields.com/ Advanced custom fields
 * https://www.wordfence.com/ security pluging / buddypress social plugin
 * pagebuilder https://de.wordpress.org/plugins/wr-pagebuilder/ Drag and Drop page builder with Bootstrap-alike elements like Carousel, Slider, https://visualcomposer.io/
 * https://wp-sync-db.github.io/ opensource-version of https://de.wordpress.org/plugins/wp-migrate-db/ Move Wordpress-DB to other server
