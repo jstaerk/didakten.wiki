@@ -183,6 +183,7 @@ Curated list of good software resources, which are open source or free (like in 
    * web console with ssh key management https://github.com/skavanagh/KeyBox
    * sync setting files https://github.com/lra/mackup
    * pandorafms.org 
+   * do sth when a file is changed https://github.com/guard/guard
    * http://www.freenas.org/
    * git-annex Git sync application https://git-annex.branchable.com/
    * File synchronization http://synkron.sourceforge.net/
