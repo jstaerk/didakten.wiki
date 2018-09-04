@@ -320,6 +320,7 @@ Curated list of good software resources, which are open source or free (like in 
    * https://github.com/devo-ps/carte API documentation
    * https://github.com/tripit/slate API documentation
    * http://sphinx-doc.org/ documentation
+   * https://antora.org/ Multi Repo ASCIIdoc documentation site generator
 ### Wiki (server based)
    * Enterprise Mediawiki fork http://de.bluespice.com/produkte/bluespice-free/download/
 ### Discussion (server based)
