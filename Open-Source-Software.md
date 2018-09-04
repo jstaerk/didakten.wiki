@@ -374,6 +374,7 @@ Curated list of good software resources, which are open source or free (like in 
 ### Obscure/Rarely used (server based)
 
  * https://wekan.github.io/ open source kanban
+ * https://pol.is/home open source survey
  * whistleblower-platform https://securedrop.org/
  * Heritrix/wayback machine server based internet page archival
  * Conference management system http://frab.github.io/frab/ and https://github.com/nevs/pentabarf  
