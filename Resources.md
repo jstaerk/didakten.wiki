@@ -29,6 +29,7 @@ Caution: Some sites may provide mixed content, watch the license
  * https://www.toptal.com/designers/subtlepatterns/ (nur Hintergründe)
  * https://www.freepik.com/
  * https://www.freepngimg.com/
+ * https://www.lottiefiles.com/
 
 ## Videos
  * https://videos.pexels.com/
