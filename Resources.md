@@ -68,6 +68,7 @@ Caution: Some sites may provide mixed content, watch the license
 * http://datatables.net for tables/pagination etc tablesorter from http://mottie.github.io/tablesorter/
 * multiple-select/tagging http://harvesthq.github.io/chosen/ or (better) http://ivaynberg.github.io/select2/, 
 * datepicker https://plugins.jquery.com/filthypillow/,  
+* color picker http://bgrins.github.io/spectrum/
 * Uploader:  Uploader: http://www.dropzonejs.com/ 
 * Zoomable images https://openseadragon.github.io/ https://storymap.knightlab.com/gigapixel/
 * Carousel/Slider http://kenwheeler.github.io/slick/ or https://flickity.metafizzy.co/, 
