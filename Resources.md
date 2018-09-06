@@ -146,6 +146,7 @@ Caution: Some sites may provide mixed content, watch the license
  * https://material.io/icons/
  * https://fortawesome.github.io/Font-Awesome/
  * http://www.androidicons.com/
+ * http://www.entypo.com/
 
 ## Music, Sound
  * http://www.freemusicarchive.org
