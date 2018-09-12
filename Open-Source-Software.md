@@ -326,6 +326,7 @@ Curated list of good software resources, which are open source or free (like in 
    * Enterprise Mediawiki fork http://de.bluespice.com/produkte/bluespice-free/download/
 ### Discussion (server based)
    * http://www.discourse.org/, e.g. discuss.atom.io, https://esotalk.org/
+   * https://github.com/coralproject/talk comments plattform
 ### E-Mail, PIM and Productivity (server based)
 * Kolab Groupware
 * Open Xchange Groupware
