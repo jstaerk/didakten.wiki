@@ -175,11 +175,12 @@ Curated list of good software resources, which are open source or free (like in 
    * X Server:  https://sourceforge.net/projects/vcxsrv/ https://sourceforge.net/projects/xming/
    * linux system status https://github.com/oguzhaninan/Stacer
    * Find files by name Everything https://www.voidtools.com/ 
-   * Open source Partitionierungssoftware http://gparted.sourceforge.net/
+   * Open source disk partitioner http://gparted.sourceforge.net/
    * Deployment: Package management http://www.opsi.org/ http://m23.sourceforge.net/ (Linux only), Windows Update management https://wpkg.org/, linux automated installation fai-project.org, Setup package manager http://ketarin.canneverbe.com/
    * local search engine http://docfetcher.sourceforge.net/de/
    * http://rundeck.org/ job scheduler with user mnt
    * https://etcher.io/ ISO writer
+   * https://rufus.akeo.ie/ make usb sticks bootable (for windows)
    * web console with ssh key management https://github.com/skavanagh/KeyBox
    * sync setting files https://github.com/lra/mackup
    * pandorafms.org 
@@ -192,7 +193,7 @@ Curated list of good software resources, which are open source or free (like in 
    * peer-to-peer file sync https://syncthing.net/ 
    * Boot repair iso http://sourceforge.net/p/boot-repair-cd/home/Home/
    * WinAudit, Hardware components list/inventory https://winaudit.codeplex.com/
-   * (windows) deleted file recovery  http://www.piriform.com/recuva/download (alternative http://www.cgsecurity.org/wiki/PhotoRec_DE?)
+   * (windows) deleted file recovery  http://www.piriform.com/recuva/download (alternative http://www.cgsecurity.org/wiki/PhotoRec_DE und https://www.cgsecurity.org/wiki/TestDisk)
    * (windows) Disk space overview: WinDirStat http://windirstat.info/ (linux kdirstat)
    * duplicity backup, duplicaty windows version http://code.google.com/p/duplicati/
    * DVDisaster, dvd/bd archival (additional CRC), http://dvdisaster.net/
