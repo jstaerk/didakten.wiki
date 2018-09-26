@@ -175,6 +175,7 @@ Curated list of good software resources, which are open source or free (like in 
    * X Server:  https://sourceforge.net/projects/vcxsrv/ https://sourceforge.net/projects/xming/
    * linux system status https://github.com/oguzhaninan/Stacer
    * Find files by name Everything https://www.voidtools.com/ 
+   * OSX install disc creator https://macdaddy.io/install-disk-creator/
    * Open source disk partitioner http://gparted.sourceforge.net/
    * Deployment: Package management http://www.opsi.org/ http://m23.sourceforge.net/ (Linux only), Windows Update management https://wpkg.org/, linux automated installation fai-project.org, Setup package manager http://ketarin.canneverbe.com/
    * local search engine http://docfetcher.sourceforge.net/de/
