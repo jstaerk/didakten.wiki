@@ -97,6 +97,7 @@ Curated list of good software resources, which are open source or free (like in 
    * Windows filter huge files/editor https://github.com/RolandPheasant/TailBlazer/
    * Mandrill (kommerziell): transactional email delivery api (replay, serverstatus): https://www.mandrill.com/
    * emailonacid (kommerziell): https://www.emailonacid.com/ email testing and analytics
+   * PHP Mess detector static source code analysis https://phpmd.org/
    * PHP "printr on steroids" http://raveren.github.io/kint/
    * (windows) Notepad++: open source text editor for windows http://notepad-plus.sourceforge.net/, bei portableapps.com auch Portabel, Atom text editor https://atom.io/ Brackets source http://brackets.io/
    * kdiff3 ''great tool'' to spot differences between two files or two directories (includes merge functionality) http://kdiff3.sourceforge.net/
