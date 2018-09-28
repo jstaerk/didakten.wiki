@@ -337,7 +337,7 @@ Curated list of good software resources, which are open source or free (like in 
 * Squirrelmail  Webmailer
 * Mailcow mail server bundle
 * Iredmail mail server bundle 
-* Time Tracker https://github.com/CoralTime/CoralTime
+* Time Tracker https://github.com/CoralTime/CoralTime , https://github.com/overshard/timestrap
 
 ### File-based/Static CMS (server based)
 
