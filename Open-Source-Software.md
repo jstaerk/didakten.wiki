@@ -379,6 +379,7 @@ Curated list of good software resources, which are open source or free (like in 
 
 ### Obscure/Rarely used (server based)
 
+ * https://github.com/HabitRPG/habitica/ Habit tracking/changing system
  * https://wekan.github.io/ open source kanban
  * https://pol.is/home open source survey
  * whistleblower-platform https://securedrop.org/
