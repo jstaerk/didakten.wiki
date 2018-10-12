@@ -9,29 +9,17 @@
 
 
 ### Plugins, Libraries
-
-
-
  * 3d web Bibliotheken: https://threejs.org/, https://aframe.io/ (VR)
- * Xajax http://www.xajaxproject.org : AJAX for PHP or Google Web Toolkit http://code.google.com/webtoolkit/
- * http://www.opauth.org/ Open Source Authentification for PHP
  * Open-Source-Pastebin https://privatebin.info/
  * Javascript Password Strength https://blogs.dropbox.com/tech/2012/04/zxcvbn-realistic-password-strength-estimation/
- * Monolog PHP logger https://github.com/Seldaek/monolog
  * Charts: https://d3js.org/, d3js based https://plot.ly/, plot.ly based scientific data plots/charts: http://jupyter.org/, http://canvasjs.com/ (kommerziell),  
  * Java: Spring boot, jhipster, http://www.dropwizard.io/
  * Compare libraries https://php.libhunt.com/
  * File browser / Ajax explorer / https://pydio.com/ http://sourceforge.net/projects/ajaxplorer/
  * Javascript-Source Code Editor: https://ace.c9.io/ ACE https://github.com/ajaxorg/ace/ see also https://en.wikipedia.org/wiki/Comparison_of_JavaScript-based_source_code_editors
- * Javascript-Timeline http://timeline.knightlab.com/ https://github.com/NUKnightLab/TimelineJS3
  * Modestmaps: BSD Maps for Flex http://modestmaps.com/
- * SWFUpload: flash uploader to upload multiple files simultaneously http://www.swfupload.org/
- * PHP charts: http://pchart.sourceforge.net/, (JS) http://www.chartjs.org/
- * Read and write Excel in PHP http://phpexcel.codeplex.com/, s.a. http://christianhartwig81.wordpress.com/2011/05/08/erste-schritte-mit-phpexcel/
- * PHP password hashing: http://www.openwall.com/phpass/
- * PHP http request library https://github.com/guzzle/guzzle
- * http://papaparse.com/ Javascript CSV parser
- * JS-scrolling: greensocks, superscrollorama
+
+
  * Mobile App Development
   * Sencha Touch
   * PhoneGap 
@@ -41,7 +29,13 @@
 
 ### PHP Libraries
 * http://php-di.org, see also https://github.com/mikedfunk/php-di-example
-* monolog/monolog
+* Monolog PHP logger https://github.com/Seldaek/monolog
+* PHP charts: http://pchart.sourceforge.net/, (JS) http://www.chartjs.org/
+* PHP password hashing: http://www.openwall.com/phpass/
+* PHP http request library https://github.com/guzzle/guzzle
+* http://www.opauth.org/ Open Source Authentification for PHP
+ * Read and write Excel in PHP http://phpexcel.codeplex.com/, s.a. http://christianhartwig81.wordpress.com/2011/05/08/erste-schritte-mit-phpexcel/
+
 * https://robo.li/ PHP task runner
  * PHP-Frameworks 
   * Zend Framework (kaum Erfahrung)
@@ -57,6 +51,25 @@
   * https://github.com/foreverjs/forever
   * https://pm2.io/
   * http://strong-pm.io/
+
+### Javascript libraries
+* Javascript-Timeline http://timeline.knightlab.com/ https://github.com/NUKnightLab/TimelineJS3
+* http://papaparse.com/ Javascript CSV parser
+* JS-scrolling: greensocks, superscrollorama
+* create, load and edit SVGs: http://snapsvg.io/ (just to create SVGs http://svgjs.com/ is sufficient) 
+* http://www.cannonjs.org/ Javascript Physics engine
+* https://threejs.org/ Javascript WebGL engine
+* https://aframe.io/ ThreeJS scene graph for AR and VR
+* Sketchpad/image editor https://github.com/ivictbor/painterro 
+* HTML-Editors and File Browser
+   * CKEditor http://ckeditor.com/
+   * tinymce http://www.tinymce.com/
+   * Aloha HTML5 http://aloha-editor.org/
+   * Summernote http://summernote.org/
+   * Ajax File Browser (ajaxfb): http://sourceforge.net/projects/ajaxfb/
+   * https://github.com/xing/wysihtml5
+   * http://vistaprint.github.io/ArteJS/
+
 ### JQuery Plugins
 * http://datatables.net for tables/pagination etc tablesorter from http://mottie.github.io/tablesorter/
 * multiple-select/tagging http://harvesthq.github.io/chosen/ or (better) http://ivaynberg.github.io/select2/, 
@@ -77,19 +90,6 @@
 * Reveal when scrolling https://github.com/matthieua/WOW
 * Filter & sort layouts https://isotope.metafizzy.co/
 * Hand drawn lookalike charts http://roughjs.com/
-### Javascript libraries
-* create, load and edit SVGs: http://snapsvg.io/ (just to create SVGs http://svgjs.com/ is sufficient) 
-* http://www.cannonjs.org/ Javascript Physics engine
-* https://threejs.org/ Javascript WebGL engine
-* https://aframe.io/ ThreeJS scene graph for AR and VR
-* HTML-Editors and File Browser
-   * CKEditor http://ckeditor.com/
-   * tinymce http://www.tinymce.com/
-   * Aloha HTML5 http://aloha-editor.org/
-   * Summernote http://summernote.org/
-   * Ajax File Browser (ajaxfb): http://sourceforge.net/projects/ajaxfb/
-   * https://github.com/xing/wysihtml5
-   * http://vistaprint.github.io/ArteJS/
 
 ### Bootstrap Plugins
 * Date Range Picker http://www.daterangepicker.com/ 
