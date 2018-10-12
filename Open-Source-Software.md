@@ -163,7 +163,9 @@ Curated list of good software resources, which are open source or free (like in 
 ### Sound
    * https://www.audacityteam.org/ Open Source Sound Editor
    * Voicemeeter/banana (Donationware only): Good mixer for Windows https://www.vb-audio.com/Voicemeeter/banana.htm
-   * http://overtone.github.io/ programming language for music
+   * programming languages for music
+      * http://overtone.github.io/ 
+      * https://supercollider.github.io/ 
 
 ### Communication
    * https://www.thunderbird.net/ Email client
