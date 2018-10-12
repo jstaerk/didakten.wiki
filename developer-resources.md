@@ -1,0 +1,118 @@
+## Developer resources
+* https://caniuse.com/
+* https://libraries.io/ Library search engine
+* https://github.com/kriswallsmith/assetic PHP asset (javascript/css) file management library
+* German page on how to calculate various checksums http://www.pruefziffernberechnung.de/
+* https://www.freecodecamp.org/ ?
+* Captcha Email addresses https://spamty.eu
+* Captcha everything else https://www.google.com/recaptcha/intro/v3beta.html
+### Plugins, Libraries
+
+
+
+ * 3d web Bibliotheken: https://threejs.org/, https://aframe.io/ (VR)
+ * Xajax http://www.xajaxproject.org : AJAX for PHP or Google Web Toolkit http://code.google.com/webtoolkit/
+ * http://www.opauth.org/ Open Source Authentification for PHP
+ * Open-Source-Pastebin https://privatebin.info/
+ * Javascript Password Strength https://blogs.dropbox.com/tech/2012/04/zxcvbn-realistic-password-strength-estimation/
+ * Monolog PHP logger https://github.com/Seldaek/monolog
+ * Charts: https://d3js.org/, d3js based https://plot.ly/, plot.ly based scientific data plots/charts: http://jupyter.org/, http://canvasjs.com/ (kommerziell),  
+ * Java: Spring boot, jhipster, http://www.dropwizard.io/
+ * Compare libraries https://php.libhunt.com/
+ * File browser / Ajax explorer / https://pydio.com/ http://sourceforge.net/projects/ajaxplorer/
+ * Javascript-Source Code Editor: https://ace.c9.io/ ACE https://github.com/ajaxorg/ace/ see also https://en.wikipedia.org/wiki/Comparison_of_JavaScript-based_source_code_editors
+ * Javascript-Timeline http://timeline.knightlab.com/ https://github.com/NUKnightLab/TimelineJS3
+ * Modestmaps: BSD Maps for Flex http://modestmaps.com/
+ * SWFUpload: flash uploader to upload multiple files simultaneously http://www.swfupload.org/
+ * PHP charts: http://pchart.sourceforge.net/, (JS) http://www.chartjs.org/
+ * Read and write Excel in PHP http://phpexcel.codeplex.com/, s.a. http://christianhartwig81.wordpress.com/2011/05/08/erste-schritte-mit-phpexcel/
+ * PHP password hashing: http://www.openwall.com/phpass/
+ * PHP http request library https://github.com/guzzle/guzzle
+ * http://papaparse.com/ Javascript CSV parser
+ * JS-scrolling: greensocks, superscrollorama
+ * Mobile App Development
+  * Sencha Touch
+  * PhoneGap 
+  * Titanium http://www.appcelerator.com/titanium/
+  * Kendo UI
+  * Jquery Mobile 
+
+### PHP Libraries
+* http://php-di.org, see also https://github.com/mikedfunk/php-di-example
+* monolog/monolog
+* https://robo.li/ PHP task runner
+ * PHP-Frameworks 
+  * Zend Framework (kaum Erfahrung)
+  * Codeigniger
+  * Symfony
+  * https://swagger.io/ API framework
+  * http://angularjs.org/ web app framework
+  * responsive framework http://foundation.zurb.com/
+  * frontend framework: http://twitter.github.io/bootstrap/
+  * Social media framework elgg https://elgg.org/
+### Node Libraries
+* Process managers
+  * https://github.com/foreverjs/forever
+  * https://pm2.io/
+  * http://strong-pm.io/
+### JQuery Plugins
+* http://datatables.net for tables/pagination etc tablesorter from http://mottie.github.io/tablesorter/
+* multiple-select/tagging http://harvesthq.github.io/chosen/ or (better) http://ivaynberg.github.io/select2/, 
+* datepicker https://plugins.jquery.com/filthypillow/,  
+* color picker http://bgrins.github.io/spectrum/
+* Uploader:  Uploader: http://www.dropzonejs.com/ 
+* Zoomable images https://openseadragon.github.io/ https://storymap.knightlab.com/gigapixel/
+* Carousel/Slider http://kenwheeler.github.io/slick/ or https://flickity.metafizzy.co/, 
+* Form validator: http://parsleyjs.org/, 
+* Galleries: FancyBox2 http://fancyapps.com/fancybox/ 
+* Miscellaneous https://github.com/ivoviz/feedback , 
+* video player http://jplayer.org/, 
+* 360° product viewer http://www.360slider.com/, Spin360 https://github.com/easyw/spin360 = http://spritespin.ginie.eu/
+* 360° panorama viewer http://www.marzipano.net/
+* Tree/Hierachy https://www.jstree.com/, 
+* Cookie notice https://cookieconsent.insites.com/. 
+* Zoom: http://www.elevateweb.co.uk/image-zoom, Scroll magic: http://scrollmagic.io/ 
+* Reveal when scrolling https://github.com/matthieua/WOW
+* Filter & sort layouts https://isotope.metafizzy.co/
+* Hand drawn lookalike charts http://roughjs.com/
+### Javascript libraries
+* create, load and edit SVGs: http://snapsvg.io/ (just to create SVGs http://svgjs.com/ is sufficient) 
+* http://www.cannonjs.org/ Javascript Physics engine
+* https://threejs.org/ Javascript WebGL engine
+* https://aframe.io/ ThreeJS scene graph for AR and VR
+* HTML-Editors and File Browser
+   * CKEditor http://ckeditor.com/
+   * tinymce http://www.tinymce.com/
+   * Aloha HTML5 http://aloha-editor.org/
+   * Summernote http://summernote.org/
+   * Ajax File Browser (ajaxfb): http://sourceforge.net/projects/ajaxfb/
+   * https://github.com/xing/wysihtml5
+   * http://vistaprint.github.io/ArteJS/
+
+### Bootstrap Plugins
+* Date Range Picker http://www.daterangepicker.com/ 
+* Treeview http://jonmiles.github.io/bootstrap-treeview/ bzw. https://github.com/jonmiles/bootstrap-treeview,
+* Notification / alert messages http://bootstrap-notify.remabledesigns.com/ 
+* Multi-select https://github.com/davidstutz/bootstrap-multiselect, 
+* Wizard https://github.com/VinceG/twitter-bootstrap-wizard scrollspy:eingebaut
+* Admin panel https://tabler.github.io/ https://github.com/mohd-isa/carbon
+### Wordpress Plugins
+* Wordpress-Framework/Boilerplate https://roots.io/ bedrock, https://assely.org/, https://framework.themosis.com/
+* https://www.advancedcustomfields.com/ Advanced custom fields
+* https://www.wordfence.com/ security pluging / buddypress social plugin
+* pagebuilder https://de.wordpress.org/plugins/wr-pagebuilder/ Drag and Drop page builder with Bootstrap-alike elements like Carousel, Slider, https://visualcomposer.io/
+* https://wp-sync-db.github.io/ opensource-version of https://de.wordpress.org/plugins/wp-migrate-db/ Move Wordpress-DB to other server
+* https://de.wordpress.org/plugins/wordpress-seo/ SEO-Optimizer
+* https://de.wordpress.org/plugins/updraftplus Automatic Backup
+* https://de.wordpress.org/plugins/w3-total-cache/ Cache
+* Search: https://de.wordpress.org/plugins/relevanssi/ or https://searchwp.com/
+* https://wordpress.org/plugins/content-aware-sidebars/ Content aware sidebars
+* https://github.com/mainwp/mainwp Site management and joint update s.a. (kommerziell?) https://de.wordpress.org/plugins/search/managewp/ Multi-Installation-Tool (distribute Plugins)
+* https://de.wordpress.org/plugins/qtranslate-x/ Translate contents 
+* https://de.wordpress.org/plugins/nextgen-gallery/ Gallery
+* https://de.wordpress.org/plugins/autodescription/ The SEO Framework
+* https://wpbean.com/product/wpb-filterable-portfolio/ Filterbares Portfolio
+* https://de.wordpress.org/plugins/content-aware-sidebars/ Content aware sidebars
+* https://de.wordpress.org/plugins/all-in-one-wp-security-and-firewall/ Security
+* Themes e.g. : https://de.wordpress.org/themes/onepress/ and https://de.wordpress.org/themes/anderson-lite/
+
