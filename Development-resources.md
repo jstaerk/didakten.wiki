@@ -121,6 +121,7 @@
 # Learning
 ## Free learning materials
 * http://www.code.org
+* https://appcamps.de/
 ## Free MOOCs
 * codecademy.com
 * katacoda.com
