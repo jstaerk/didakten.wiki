@@ -255,54 +255,6 @@ Curated list of good software resources, which are open source or free (like in 
   * live e.g. during conferences http://www.pollev.com (free?)
   * realtime live wiki / collaborative editor https://spacepads.de/, http://etherpad.org/ 
  
-
-### Libraries (server based)
-
- * HTML-Editors and File Browser
-    * CKEditor http://ckeditor.com/
-    * tinymce http://www.tinymce.com/
-    * Aloha HTML5 http://aloha-editor.org/
-    * Summernote http://summernote.org/
-    * Ajax File Browser (ajaxfb): http://sourceforge.net/projects/ajaxfb/
-    * https://github.com/xing/wysihtml5
- * WebGL demos http://www.pouet.net/prod.php?which=59697
- * 3d web Bibliotheken: https://threejs.org/, https://aframe.io/ (VR)
- * Xajax http://www.xajaxproject.org : AJAX für PHP oder Google Web Toolkit http://code.google.com/webtoolkit/
- * http://www.opauth.org/ Open Source Authentifizierung für PHP
- * Open-Source-Pastebin https://privatebin.info/
- * Javascript Password Strength https://blogs.dropbox.com/tech/2012/04/zxcvbn-realistic-password-strength-estimation/
- * Monolog PHP logger https://github.com/Seldaek/monolog
- * Charts: https://d3js.org/, d3js based https://plot.ly/, plot.ly based scientific data plots/charts: http://jupyter.org/, http://canvasjs.com/ (kommerziell),  
- * Java: Spring boot, jhipster, http://www.dropwizard.io/
- * Bibliotheken vergleichen https://php.libhunt.com/
- * Dateibrowser / Ajax explorer / https://pydio.com/ http://sourceforge.net/projects/ajaxplorer/
- * Javascript-Source Code Editor: https://ace.c9.io/ ACE https://github.com/ajaxorg/ace/ see also https://en.wikipedia.org/wiki/Comparison_of_JavaScript-based_source_code_editors
- * Javascript-Timeline http://timeline.knightlab.com/ https://github.com/NUKnightLab/TimelineJS3
- * Modestmaps: BSD Maps für Flex http://modestmaps.com/ (oder die kommerziellen von ILog nutzen)
- * SWFUpload: flash uploader um mehrere Dateien gleichzeitig hochzuladen http://www.swfupload.org/
- * PHP charts: http://pchart.sourceforge.net/, (JS) http://www.chartjs.org/
- * Read and write Excel in PHP http://phpexcel.codeplex.com/, s.a. http://christianhartwig81.wordpress.com/2011/05/08/erste-schritte-mit-phpexcel/
- * PHP password hashing: http://www.openwall.com/phpass/
- * PHP http request bibliothek https://github.com/guzzle/guzzle
- * http://papaparse.com/ Javascript CSV parser
- * JS-scrolling: greensocks, superscrollorama
- * PHP-Frameworks 
-  * Zend Framework (kaum Erfahrung)
-  * Codeigniger
-  * Symfony
-  * https://swagger.io/ API framework
-  * http://angularjs.org/ web app framework
-  * responsive framework http://foundation.zurb.com/
-  * frontend framework: http://twitter.github.io/bootstrap/
-  * Social media framework elgg https://elgg.org/
- * Mobile App Development
-  * Sencha Touch
-  * PhoneGap 
-  * Titanium http://www.appcelerator.com/titanium/
-  * Kendo UI
-  * Jquery Mobile 
-
-
 ### Server based system tools (server based)
 * https://www.proxmox.com/de/ Virtualization server (VMware ESXI open Source alternative)
 * https://www.proxmox.com/de/proxmox-mail-gateway Anti Spam Gateway
