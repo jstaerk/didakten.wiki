@@ -46,8 +46,8 @@ Caution: Some sites may provide mixed content, watch the license
    * http://getskeleton.com/
  * Bootstrap-Templates http://bootswatch.com/ ,  http://startbootstrap.com/
 
-## Devloper resources
-see [[developer resources]]
+## Development resources
+see [[development resources]]
 
 ## Vectors/Cliparts 
  * http://www.openclipart.org Public domain SVG files
