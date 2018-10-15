@@ -265,7 +265,9 @@ Curated list of good software resources, which are open source or free (like in 
 
 ### Document management (server based)
    * Alfresco
-   * Resourcespace (Digital Asset Management) http://www.resourcespace.org/
+   * Digital Asset Management 
+     * Resourcespace http://www.resourcespace.org/
+     * w/ machine learning https://github.com/photoprism/
    * Seafile (dropbox-alternative)
    * https://mayan.readthedocs.io/en/latest/, https://github.com/danielquinn/paperless, https://github.com/openpaperwork/paperwork
 ### Documentation management (server based)
