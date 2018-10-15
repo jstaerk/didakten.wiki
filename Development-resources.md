@@ -141,4 +141,5 @@ to learn coding in Frankfurt am Main, Germany
 
 ## Miscellaneous links 
 * Social media: bought likes (german) https://youtu.be/FxxbxVg8_Kg
+* http://motionographer.com/2015/07/06/user-interface-design-why-motion-matters/
 
