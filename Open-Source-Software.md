@@ -338,7 +338,8 @@ Curated list of good software resources, which are open source or free (like in 
  * https://github.com/HabitRPG/habitica/ Habit tracking/changing system
  * https://github.com/VirusTotal/yara "The pattern matching swiss knife" for file and malware signatures
  * https://wekan.github.io/ open source kanban
- * https://pol.is/home open source survey
+ * https://pol.is/home open source survey/sentiment analysis
+ * https://solid.mit.edu/ decentralized storage of social data 
  * whistleblower-platform https://securedrop.org/
  * Heritrix/wayback machine server based internet page archival
  * Conference management system http://frab.github.io/frab/ and https://github.com/nevs/pentabarf  
