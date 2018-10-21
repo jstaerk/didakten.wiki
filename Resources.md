@@ -45,6 +45,7 @@ Caution: Some sites may provide mixed content, watch the license
    * https://getuikit.com/
    * http://getskeleton.com/
  * Bootstrap-Templates http://bootswatch.com/ ,  http://startbootstrap.com/
+ * Opensource Wordpress Themes bspw. http://www.andersnoren.se/teman/
 
 ## Development resources
 see [[development resources]]
