@@ -97,6 +97,7 @@
 * Notification / alert messages http://bootstrap-notify.remabledesigns.com/ 
 * Multi-select https://github.com/davidstutz/bootstrap-multiselect, 
 * Wizard https://github.com/VinceG/twitter-bootstrap-wizard scrollspy:eingebaut
+* Toggles statt checkboxes http://www.bootstraptoggle.com/
 * Admin panel https://tabler.github.io/ https://github.com/mohd-isa/carbon
 ### Wordpress Plugins
 * Wordpress-Framework/Boilerplate https://roots.io/ bedrock, https://assely.org/, https://framework.themosis.com/
