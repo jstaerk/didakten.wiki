@@ -6,7 +6,7 @@
   * Systeme patchen, sichere Passwörter
   * Warum bin ich potentielles Opfer?
 * Nur gutes Marketing, oder?
-  * Tracking, 3rd party cookies
+  * Tracking, 3rd party cookies: Abmelden
   * Algorithmus sagt nein
   * Fake news
   * Follower kaufen, Influencer werden
