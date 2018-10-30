@@ -1,0 +1,14 @@
+* Sicherheit 
+  * Datenschutz
+  * Was im Netz passiert, bleibt im Netz
+  * A sagt über B, deswegen weiß C
+* Datensicherheit
+  * Systeme patchen, sichere Passwörter
+  * Warum bin ich potentielles Opfer?
+* Nur gutes Marketing, oder?
+  * Tracking, 3rd party cookies
+  * Algorithmus sagt nein
+  * Fake news
+  * Follower kaufen, Influencer werden
+  * Social engineering, Gaslighting, Hater und Mobbing
+* Zeit und Erreichbarkeitsmanagement, FOMO
