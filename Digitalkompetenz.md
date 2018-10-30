@@ -1,7 +1,7 @@
-* Sicherheit 
-  * Datenschutz
+* Datenschutz
   * Was im Netz passiert, bleibt im Netz
   * A sagt über B, deswegen weiß C
+  * Gesichtserkennung und Deep fakes
 * Datensicherheit
   * Systeme patchen, sichere Passwörter
   * Warum bin ich potentielles Opfer?
