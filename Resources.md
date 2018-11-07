@@ -81,6 +81,7 @@ see [[development resources]]
  * https://fortawesome.github.io/Font-Awesome/
  * http://www.androidicons.com/
  * http://www.entypo.com/
+ * https://akveo.github.io/eva-icons/
 
 ## Music, Sound
  * http://www.freemusicarchive.org
