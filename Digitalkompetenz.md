@@ -12,3 +12,4 @@
   * Follower kaufen, Influencer werden
   * Social engineering, Gaslighting, Hater und Mobbing
 * Zeit und Erreichbarkeitsmanagement, FOMO
+* Unverbindlichkeit/Hacktivismus/Flashmob/Shitstorm
