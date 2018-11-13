@@ -12,4 +12,5 @@
   * Follower kaufen, Influencer werden
   * Social engineering, Gaslighting, Hater und Mobbing
 * Zeit und Erreichbarkeitsmanagement, FOMO
+* Cybergrooming
 * Unverbindlichkeit/Clicktivismus/Hacktivismus/Flashmob/Shitstorm
