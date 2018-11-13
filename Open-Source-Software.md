@@ -292,6 +292,9 @@ Curated list of good software resources, which are open source or free (like in 
 * Open Xchange Groupware
 * Roundcube Webmailer
 * Squirrelmail  Webmailer
+* presentations
+  * reveal.js
+  * http://sozi.baierouge.fr/ free prezi clone
 * Mailcow mail server bundle
 * Iredmail mail server bundle 
 * Time Tracker https://github.com/CoralTime/CoralTime , https://github.com/overshard/timestrap
