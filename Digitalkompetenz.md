@@ -14,3 +14,4 @@
 * Zeit und Erreichbarkeitsmanagement, FOMO
 * Cybergrooming
 * Unverbindlichkeit/Clicktivismus/Hacktivismus/Flashmob/Shitstorm
+* Bitcoins, Darknet, Freemium/Lootboxen
