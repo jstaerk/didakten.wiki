@@ -7,6 +7,8 @@
 * Captcha Email addresses https://spamty.eu
 * Captcha everything else https://www.google.com/recaptcha/intro/v3beta.html
 
+### Software
+Please refer to https://github.com/jstaerk/didakten/wiki/Open-Source-Software#Development 
 
 ### Plugins, Libraries
  * 3d web Bibliotheken: https://threejs.org/, https://aframe.io/ (VR)
@@ -118,6 +120,10 @@
 * https://de.wordpress.org/plugins/content-aware-sidebars/ Content aware sidebars
 * https://de.wordpress.org/plugins/all-in-one-wp-security-and-firewall/ Security
 * Themes e.g. : https://de.wordpress.org/themes/onepress/ and https://de.wordpress.org/themes/anderson-lite/
+
+### Charting
+* Railroad diagrams https://tabatkins.github.io/railroad-diagrams/generator.html 
+* Sequence diagrams https://bramp.github.io/js-sequence-diagrams/
 
 # Learning
 ## Free learning materials
