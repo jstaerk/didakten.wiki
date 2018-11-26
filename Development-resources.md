@@ -122,8 +122,8 @@ Please refer to https://github.com/jstaerk/didakten/wiki/Open-Source-Software#De
 * Themes e.g. : https://de.wordpress.org/themes/onepress/ and https://de.wordpress.org/themes/anderson-lite/
 
 ### Charting
-* Railroad diagrams https://tabatkins.github.io/railroad-diagrams/generator.html 
-* Sequence diagrams https://bramp.github.io/js-sequence-diagrams/
+* Railroad diagrams: e.g. for Grammars Online JS https://tabatkins.github.io/railroad-diagrams/generator.html, Alternative http://www.bottlecaps.de/rr/ui
+* Sequence diagrams: e.g. for Protocols https://bramp.github.io/js-sequence-diagrams/
 
 # Learning
 ## Free learning materials
