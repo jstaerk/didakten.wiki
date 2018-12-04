@@ -354,7 +354,10 @@ Curated list of good software resources, which are open source or free (like in 
  * Ulteo open virtual desktop terminalserver with app sandbox and web interface http://www.ulteo.com/home/en/ovdi/openvirtualdesktop?autolang=en
  * x2go terminal server with linux- windows, mac and thin clients http://www.x2go.org
  * LTSP: thin client terminal server http://www.ltsp.org
- * adaptive /captive wlan firewall: chillispot http://www.chillispot.info/ (management: http://radiusdesk.com/) and https://packetfence.org/ 
+ * adaptive /captive wlan firewall:
+   * chillispot http://www.chillispot.info/
+   * focus Firewall https://packetfence.org/ 
+   * w/Radius: https://zeroshell.org/, http://radiusdesk.com/
  * application virtualization: http://www.evalaze.de/
  * Kiosk: http://boothbox.sourceforge.net/ is really old so I would go for http://www.linutop.com/ or http://porteus-kiosk.org/
  * MySQLDump-Importer http://www.ozerov.de/bigdump/
