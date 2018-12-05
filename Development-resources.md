@@ -56,13 +56,18 @@ Please refer to https://github.com/jstaerk/didakten/wiki/Open-Source-Software#De
 * Javascript-Timeline http://timeline.knightlab.com/ https://github.com/NUKnightLab/TimelineJS3
 * http://papaparse.com/ Javascript CSV parser
 * JS-scrolling: greensocks, superscrollorama
-* create, load and edit SVGs: http://snapsvg.io/ (just to create SVGs http://svgjs.com/ is sufficient) 
+
 * http://www.cannonjs.org/ Javascript Physics engine
 * https://threejs.org/ Javascript WebGL engine
 * https://aframe.io/ ThreeJS scene graph for AR and VR
 * Maps
    * 2d/3d maps https://maptalks.org/
    * https://leafletjs.com/
+* SVG 
+   * create SVGs http://svgjs.com/ 
+   * create, load and edit SVGs: http://snapsvg.io/ 
+   * SVG pan and zoom https://github.com/ariutta/svg-pan-zoom
+   * Wayfinding https://github.com/ucdavis/wayfinding
  * Charts: 
    * https://d3js.org/, 
    * d3js based https://plot.ly/ 
