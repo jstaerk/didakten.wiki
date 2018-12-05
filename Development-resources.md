@@ -19,7 +19,6 @@ Please refer to https://github.com/jstaerk/didakten/wiki/Open-Source-Software#De
  * Compare libraries https://php.libhunt.com/
  * File browser / Ajax explorer / https://pydio.com/ http://sourceforge.net/projects/ajaxplorer/
  * Javascript-Source Code Editor: https://ace.c9.io/ ACE https://github.com/ajaxorg/ace/ see also https://en.wikipedia.org/wiki/Comparison_of_JavaScript-based_source_code_editors
- * Modestmaps: BSD Maps for Flex http://modestmaps.com/
 
 
  * Mobile App Development
@@ -62,6 +61,10 @@ Please refer to https://github.com/jstaerk/didakten/wiki/Open-Source-Software#De
 * http://www.cannonjs.org/ Javascript Physics engine
 * https://threejs.org/ Javascript WebGL engine
 * https://aframe.io/ ThreeJS scene graph for AR and VR
+* Maps
+   * 2d/3d maps https://maptalks.org/
+   * https://leafletjs.com/
+
 * Sketchpad/image editor https://github.com/ivictbor/painterro 
 * HTML-Editors and File Browser
    * CKEditor http://ckeditor.com/
