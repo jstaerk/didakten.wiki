@@ -63,6 +63,8 @@ Please refer to https://github.com/jstaerk/didakten/wiki/Open-Source-Software#De
 * Maps
    * 2d/3d maps https://maptalks.org/
    * https://leafletjs.com/
+   * https://openlayers.org/
+   * http://kartograph.org/
 * SVG 
    * create SVGs http://svgjs.com/ 
    * create, load and edit SVGs: http://snapsvg.io/ 
