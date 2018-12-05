@@ -14,7 +14,6 @@ Please refer to https://github.com/jstaerk/didakten/wiki/Open-Source-Software#De
  * 3d web Bibliotheken: https://threejs.org/, https://aframe.io/ (VR)
  * Open-Source-Pastebin https://privatebin.info/
  * Javascript Password Strength https://blogs.dropbox.com/tech/2012/04/zxcvbn-realistic-password-strength-estimation/
- * Charts: https://d3js.org/, d3js based https://plot.ly/, plot.ly based scientific data plots/charts: http://jupyter.org/, http://canvasjs.com/ (kommerziell),  
  * Java: Spring boot, jhipster, http://www.dropwizard.io/
  * Compare libraries https://php.libhunt.com/
  * File browser / Ajax explorer / https://pydio.com/ http://sourceforge.net/projects/ajaxplorer/
@@ -64,6 +63,11 @@ Please refer to https://github.com/jstaerk/didakten/wiki/Open-Source-Software#De
 * Maps
    * 2d/3d maps https://maptalks.org/
    * https://leafletjs.com/
+ * Charts: 
+   * https://d3js.org/, 
+   * d3js based https://plot.ly/ 
+   * scientific data plots/charts: http://jupyter.org/, 
+   * echarts https://ecomfe.github.io/echarts-doc/public/
 
 * Sketchpad/image editor https://github.com/ivictbor/painterro 
 * HTML-Editors and File Browser
