@@ -34,19 +34,6 @@ Caution: Some sites may provide mixed content, watch the license
 ## Videos
  * https://videos.pexels.com/
  * https://www.videvo.net/stock-video-footage/
-
-## Templates, CSS boilerplates
- * https://templated.co/
- * http://www.oswd.org/
- * http://www.openwebdesign.org/
- * Frontend-"Boilerplate"-Frameworks: 
-   * https://getbootstrap.com/
-   * https://foundation.zurb.com/
-   * https://getuikit.com/
-   * http://getskeleton.com/
- * Bootstrap-Templates http://bootswatch.com/ ,  http://startbootstrap.com/
- * Opensource Wordpress Themes bspw. http://www.andersnoren.se/teman/
-
 ## Development resources
 see [[development resources]]
 
