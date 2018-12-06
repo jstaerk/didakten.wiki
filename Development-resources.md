@@ -7,6 +7,19 @@
 * Captcha Email addresses https://spamty.eu
 * Captcha everything else https://www.google.com/recaptcha/intro/v3beta.html
 
+## Templates, CSS boilerplates
+ * https://templated.co/
+ * http://www.oswd.org/
+ * http://www.openwebdesign.org/
+ * Frontend-"Boilerplate"-Frameworks: 
+   * https://getbootstrap.com/
+   * https://foundation.zurb.com/
+   * https://getuikit.com/
+   * http://getskeleton.com/
+ * Bootstrap-Templates http://bootswatch.com/ ,  http://startbootstrap.com/
+ * Opensource Wordpress Themes bspw. http://www.andersnoren.se/teman/
+
+
 ### Software
 Please refer to https://github.com/jstaerk/didakten/wiki/Open-Source-Software#Development 
 
