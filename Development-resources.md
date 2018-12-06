@@ -173,6 +173,13 @@ to learn coding in Frankfurt am Main, Germany
 * Code+Design Camp (annual event, none in 2018, four day workshow, 50 Eur fee, can be reimbursed)
 * https://www.meetup.com/de-DE/Hackschool-Frankfurt/
 
+## Curated lists of beautiful homepages (inspiration)
+ * httpster.net 
+ * https://www.siteinspire.com/
+ * https://www.awwwards.com/
+ * http://www.uitemple.com/
+ * https://uimovement.com/
+
 ## Miscellaneous links 
 * Social media: bought likes (german) https://youtu.be/FxxbxVg8_Kg and instagram fake influencer https://www.youtube.com/watch?v=PocmxRF5D1U
 * http://motionographer.com/2015/07/06/user-interface-design-why-motion-matters/
