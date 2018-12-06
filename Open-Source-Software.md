@@ -346,6 +346,7 @@ Curated list of good software resources, which are open source or free (like in 
  * https://pol.is/home open source survey/sentiment analysis
  * https://solid.mit.edu/ decentralized storage of social data 
  * whistleblower-platform https://securedrop.org/
+ * https://www.ancestris.org/ Geneaologie-Software
  * Heritrix/wayback machine server based internet page archival
  * Conference management system http://frab.github.io/frab/ and https://github.com/nevs/pentabarf  
  * https://github.com/voc/voctoweb and https://github.com/voc/voctomix media.ccc.de conference video recording software
