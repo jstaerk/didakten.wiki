@@ -86,13 +86,6 @@ see [[development resources]]
  * http://opengameart.org/
  * http://grabcad.com/
 
-## Curated lists of beautiful homepages (inspiration)
- * httpster.net 
- * https://www.siteinspire.com/
- * https://www.awwwards.com/
- * http://www.uitemple.com/
- * https://uimovement.com/
-
 ## Other people's lists
  * https://github.com/Kavex/GameDev-Resources
  * https://github.com/Ibuprogames/gamedev-resources
