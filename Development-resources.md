@@ -17,7 +17,9 @@
    * https://getuikit.com/
    * http://getskeleton.com/
  * Bootstrap-Templates http://bootswatch.com/ ,  http://startbootstrap.com/
- * Opensource Wordpress Themes bspw. http://www.andersnoren.se/teman/
+ * Opensource Wordpress Themes bspw. 
+   * http://www.andersnoren.se/teman/
+   * https://themeisle.com/wordpress-themes/free/ (auch Woocommerce)
 
 
 ### Software
