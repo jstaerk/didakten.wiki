@@ -183,7 +183,6 @@ to learn coding in Frankfurt am Main, Germany
  * https://uimovement.com/
 
 ## Miscellaneous links 
-* Social media: bought likes (german) https://youtu.be/FxxbxVg8_Kg and instagram fake influencer https://www.youtube.com/watch?v=PocmxRF5D1U
 * http://motionographer.com/2015/07/06/user-interface-design-why-motion-matters/
 * https://github.com/dipakkr/A-to-Z-Resources-for-Students
 
