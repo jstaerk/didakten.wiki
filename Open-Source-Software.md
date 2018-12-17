@@ -105,7 +105,9 @@ Curated list of good software resources, which are open source or free (like in 
    * Visual Event bookmarklet to detect JQuery event handler http://www.sprymedia.co.uk/article/Visual+Event+2 
    * CSVed, http://csved.sjfrancke.nl/ editor for comma separated values files
    * API test tool Postman https://www.getpostman.com Insomnia https://insomnia.rest/
-   * Apache Directory Studio http://directory.apache.org/studio/ 
+   * LDAP Browser 
+     * Apache Directory Studio http://directory.apache.org/studio/ 
+     * jxplorer https://sourceforge.net/projects/jxplorer/
    * SOAP UI, Tool zum Absetzen von SOAP-Anfragen http://sourceforge.net/projects/soapui/files/
    * Virtual maschines: http://www.virtualbox.org/wiki/Downloads (donwload the open source edition, linux), http://sourceforge.net/projects/vboxwin32/ 
    * java tool db refactoring/db versioning http://www.liquibase.org/ (windows)
