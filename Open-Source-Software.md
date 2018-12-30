@@ -180,6 +180,8 @@ Curated list of good software resources, which are open source or free (like in 
 ### System Tools
    * X Server:  https://sourceforge.net/projects/vcxsrv/ https://sourceforge.net/projects/xming/
    * linux system status https://github.com/oguzhaninan/Stacer
+   * Linux show system info on background https://github.com/brndnmtthws/conky
+   * Identify file type http://mark0.net/soft-tridnet-e.html
    * Encrypt directories https://cryptomator.org/
    * Find files by name Everything https://www.voidtools.com/ 
    * OSX install disc creator https://macdaddy.io/install-disk-creator/
