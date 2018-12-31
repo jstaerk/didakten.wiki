@@ -342,6 +342,12 @@ Curated list of good software resources, which are open source or free (like in 
 * Zanata web based translation platform (similar to transifex, but FOSS?) https://github.com/zanata/zanata-platform
 * Logfile analytics: Logstash+Kibana oder bspw. https://grafana.com/
 
+### Identity management
+* FreeIPA https://www.freeipa.org
+* http://supervene.com/razdc/
+* https://www.keycloak.org/downloads.html 
+* https://evolveum.com/midpoint/about-midpoint/ 
+
 ### Obscure/Rarely used (server based)
 
  * https://github.com/HabitRPG/habitica/ Habit tracking/changing system
