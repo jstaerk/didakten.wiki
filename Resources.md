@@ -3,6 +3,9 @@ Resources for free and open source "things that can be used for free on homepage
 Caution: Some sites may provide mixed content, watch the license
 
 ## 2d image sources
+ * https://www.pexels.com/
+ * https://photos.icons8.com/
+ * https://unsplash.com/
  * Test: Lizenzfreie Bilddatenbanken http://www.netzwelt.de/news/74676_2-im-vergleich-lizenzfreie-bilddatenbanken-im.html
    * http://photocase.de
    * http://pixelquelle.de
@@ -17,29 +20,28 @@ Caution: Some sites may provide mixed content, watch the license
  * http://www.sxc.hu/
  * http://www.pixelio.de/
  * https://stocksnap.io/
- * https://unsplash.com/
  * http://www.gratisography.com/
  * http://negativespace.co/photos/
  * http://www.lifeofpix.com/gallery/
  * http://stokpic.com/
  * http://www.splashbase.co/
- * https://www.pexels.com/
  * http://magdeleine.co/
  * http://commons.wikimedia.org/wiki/Hauptseite
  * https://www.toptal.com/designers/subtlepatterns/ (nur Hintergründe)
  * https://www.freepik.com/
  * https://www.freepngimg.com/
- * https://www.lottiefiles.com/
 
 ## Videos
  * https://videos.pexels.com/
  * https://www.videvo.net/stock-video-footage/
+
 ## Development resources
 see [[development resources]]
 
 ## Vectors/Cliparts 
  * http://www.openclipart.org Public domain SVG files
  * https://github.com/benhodgson/markedup-svg-worldmap SVG World Map
+ * 2d animated vector files https://www.lottiefiles.com/
 ## Fonts
  * https://www.fontsquirrel.com/
  * http://www.openfontlibrary.org
@@ -59,22 +61,28 @@ see [[development resources]]
  * Daniel font (hand writing) https://www.dafont.com/daniel.font
 
 ## Icons
+ * https://fortawesome.github.io/Font-Awesome/
+ * https://material.io/icons/
+ * https://glyph.smarticons.co
+ * https://ionicons.com/
+ * http://ikons.piotrkwiatkowski.co.uk/
+ * http://demo.amitjakhu.com/dripicons/
  * http://sw-guide.de/webdesign-und-entwicklung/icon-sammlungen/
  * http://www.famfamfam.com/lab/icons/silk/ (CC)
  * http://tango.freedesktop.org/Tango_Desktop_Project (PD)
  * http://raphaeljs.com/icons/
  * https://feathericons.com/
- * https://material.io/icons/
- * https://fortawesome.github.io/Font-Awesome/
+ * https://github.com/danklammer/bytesize-icons
  * http://www.androidicons.com/
  * http://www.entypo.com/
  * https://akveo.github.io/eva-icons/
 
 ## Music, Sound
- * http://www.freemusicarchive.org
- * http://www.freesound.org
  * http://www.jamendo.com
+ * http://www.freesound.org
+ * http://www.freemusicarchive.org
  * https://incompetech.com/music/royalty-free/music.html
+ * https://icons8.com/music
 
 ## 3D, VR, AR
  * http://www.thingiverse.com
