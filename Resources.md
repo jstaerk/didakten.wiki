@@ -72,6 +72,7 @@ see [[development resources]]
  * http://tango.freedesktop.org/Tango_Desktop_Project (PD)
  * http://raphaeljs.com/icons/
  * https://feathericons.com/
+ * https://octicons.github.com/
  * https://github.com/danklammer/bytesize-icons
  * http://www.androidicons.com/
  * http://www.entypo.com/
