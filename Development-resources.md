@@ -158,6 +158,9 @@ Please refer to https://github.com/jstaerk/didakten/wiki/Open-Source-Software#De
 * Railroad diagrams: e.g. for Grammars Online JS https://tabatkins.github.io/railroad-diagrams/generator.html, Alternative http://www.bottlecaps.de/rr/ui
 * Sequence diagrams: e.g. for Protocols https://bramp.github.io/js-sequence-diagrams/
 
+# Backend platforms
+* https://parseplatform.org/
+
 # Learning
 ## Free learning materials
 * http://www.code.org
