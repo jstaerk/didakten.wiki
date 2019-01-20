@@ -159,7 +159,10 @@ Please refer to https://github.com/jstaerk/didakten/wiki/Open-Source-Software#De
 * Sequence diagrams: e.g. for Protocols https://bramp.github.io/js-sequence-diagrams/
 
 # Backend platforms
-* https://parseplatform.org/
+Backend as a service, persistence, push
+* https://parseplatform.org/ multi language
+* http://hood.ie/ "Javascript offline first"
+* https://github.com/rethinkdb/horizon sophisticated realtime javascript apps
 
 # Learning
 ## Free learning materials
