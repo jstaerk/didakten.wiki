@@ -184,6 +184,7 @@ Curated list of good software resources, which are open source or free (like in 
    * Linux show system info on background https://github.com/brndnmtthws/conky
    * Identify file type http://mark0.net/soft-tridnet-e.html
    * Encrypt directories https://cryptomator.org/
+   * Have multiple remote control RDP sessions simulaneously (unclear if covered by windows license) https://github.com/stascorp/rdpwrap
    * Find files by name Everything https://www.voidtools.com/ 
    * OSX install disc creator https://macdaddy.io/install-disk-creator/
    * Open source disk partitioner http://gparted.sourceforge.net/
