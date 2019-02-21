@@ -135,7 +135,11 @@ Please refer to https://github.com/jstaerk/didakten/wiki/Open-Source-Software#De
    * https://github.com/mohd-isa/carbon 
    * https://adminlte.io/
 ### Wordpress Plugins
-* Wordpress-Framework/Boilerplate https://roots.io/ bedrock, https://assely.org/, https://framework.themosis.com/
+* Wordpress-Framework/Starter themes 
+   * https://roots.io/ bedrock, 
+   * https://assely.org/, 
+   * https://framework.themosis.com/ 
+   * https://underscores.me/
 * https://www.advancedcustomfields.com/ Advanced custom fields
 * https://www.wordfence.com/ security pluging / buddypress social plugin
 * pagebuilder https://de.wordpress.org/plugins/wr-pagebuilder/ Drag and Drop page builder with Bootstrap-alike elements like Carousel, Slider, https://visualcomposer.io/
