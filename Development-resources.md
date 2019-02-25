@@ -16,6 +16,7 @@
    * https://foundation.zurb.com/
    * https://getuikit.com/
    * http://getskeleton.com/
+   * Single page html/css template: evie theme https://evie.undraw.co/
  * Bootstrap-Templates http://bootswatch.com/ ,  http://startbootstrap.com/
  * Opensource Wordpress Themes bspw. 
    * http://www.andersnoren.se/teman/
