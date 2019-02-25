@@ -39,7 +39,8 @@ Caution: Some sites may provide mixed content, watch the license
 see [[development resources]]
 
 ## Vectors/Cliparts 
- * http://www.openclipart.org Public domain SVG files
+ * http://www.openclipart.org Public domain SVG files, hundrets of thousands
+ * https://undraw.co/ Free SVG clipart in a single style color-customizable
  * https://github.com/benhodgson/markedup-svg-worldmap SVG World Map
  * 2d animated vector files https://www.lottiefiles.com/
 ## Fonts
