@@ -36,12 +36,10 @@ Please refer to https://github.com/jstaerk/didakten/wiki/Open-Source-Software#De
  * Javascript-Source Code Editor: https://ace.c9.io/ ACE https://github.com/ajaxorg/ace/ see also https://en.wikipedia.org/wiki/Comparison_of_JavaScript-based_source_code_editors
 
 
- * Mobile App Development
-  * Sencha Touch
-  * PhoneGap 
-  * Titanium http://www.appcelerator.com/titanium/
-  * Kendo UI
-  * Jquery Mobile 
+
+### C++ libraries
+* https://www.boost.org/
+* https://developers.google.com/protocol-buffers/
 
 ### PHP Libraries
 * http://php-di.org, see also https://github.com/mikedfunk/php-di-example
@@ -49,6 +47,7 @@ Please refer to https://github.com/jstaerk/didakten/wiki/Open-Source-Software#De
 * PHP charts: http://pchart.sourceforge.net/, (JS) http://www.chartjs.org/
 * PHP password hashing: http://www.openwall.com/phpass/
 * PHP http request library https://github.com/guzzle/guzzle
+* PHP "printr on steroids" http://raveren.github.io/kint/
 * http://www.opauth.org/ Open Source Authentification for PHP
  * Read and write Excel in PHP http://phpexcel.codeplex.com/, s.a. http://christianhartwig81.wordpress.com/2011/05/08/erste-schritte-mit-phpexcel/
 
@@ -101,7 +100,6 @@ Please refer to https://github.com/jstaerk/didakten/wiki/Open-Source-Software#De
    * Ajax File Browser (ajaxfb): http://sourceforge.net/projects/ajaxfb/
    * https://github.com/xing/wysihtml5
    * http://vistaprint.github.io/ArteJS/
-
 ### JQuery Plugins
 * http://datatables.net for tables/pagination etc tablesorter from http://mottie.github.io/tablesorter/
 * multiple-select/tagging http://harvesthq.github.io/chosen/ or (better) http://ivaynberg.github.io/select2/, 
