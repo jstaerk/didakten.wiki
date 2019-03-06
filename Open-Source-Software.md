@@ -82,7 +82,7 @@ Curated list of good software resources, which are open source or free (like in 
 
 
 ### Development
-
+There is also a [[list of open source libraries|Development-resources]]
    * Planning, prototyping
      * Wireframing/Prototyping https://pencil.evolus.vn/ 
      * Wireframing HTML https://meetalva.io/
@@ -123,6 +123,11 @@ Curated list of good software resources, which are open source or free (like in 
      * https://cruise.eecs.uottawa.ca/umple/ UML to source code
    * Source code analysis
      * PHP Mess detector static source code analysis https://phpmd.org/
+   * App development 
+   * Mobile App Development
+     * PhoneGap / Cordova / Ionic https://ionicframework.com/
+     * Titanium http://www.appcelerator.com/titanium/
+     
    * Game development
      * great 2- and 3d game engine https://godotengine.org/
      * GDevelop 2d game engine https://gdevelop-app.com/
