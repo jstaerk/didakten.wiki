@@ -82,49 +82,66 @@ Curated list of good software resources, which are open source or free (like in 
 
 
 ### Development
-   * Visual Studio Code https://code.visualstudio.com/download
-   * Gitup (mac only) http://gitup.co/
-   * https://cruise.eecs.uottawa.ca/umple/ UML to source code
-   * IDE Eclipse, Eclipse/PDT https://eclipse.org/pdt/ online https://eclipse.org/che/ and PDT Extensions http://p2.pdt-extensions.org/
-   * PAW (kommerziell): Mac REST API Client https://luckymarmot.com/paw
-   * PHPUnit/Selenium/PhantomJS
-   * Codeception
-   * https://github.com/jiahaog/nativefier Desktopanwendung von webanwendung erstellen
-   * Offline documentation: https://kapeli.com/dash für Mac und https://zealdocs.org für Win/Lin
-   * Diffy (test different response on same http request) https://github.com/twitter/diffy
-   * Heidisql Open-Source MySQL DB admin http://www.heidisql.com 
-   * Sequel Pro Opensource Heidi Alternative für Mac https://www.sequelpro.com/
-   * Browsersync responsive/mobile testing https://www.browsersync.io/
-   * Sequelpro Open-Source MySQL DB admin for Mac http://www.sequelpro.com/
-   * Windows filter huge files/editor https://github.com/RolandPheasant/TailBlazer/
-   * Mandrill (kommerziell): transactional email delivery api (replay, serverstatus): https://www.mandrill.com/
-   * emailonacid (kommerziell): https://www.emailonacid.com/ email testing and analytics
-   * PHP Mess detector static source code analysis https://phpmd.org/
-   * PHP "printr on steroids" http://raveren.github.io/kint/
-   * (windows) Notepad++: open source text editor for windows http://notepad-plus.sourceforge.net/, bei portableapps.com auch Portabel, Atom text editor https://atom.io/ Brackets source http://brackets.io/
-   * kdiff3 ''great tool'' to spot differences between two files or two directories (includes merge functionality) http://kdiff3.sourceforge.net/
-   * Visual Event bookmarklet to detect JQuery event handler http://www.sprymedia.co.uk/article/Visual+Event+2 
-   * CSVed, http://csved.sjfrancke.nl/ editor for comma separated values files
-   * API test tool Postman https://www.getpostman.com Insomnia https://insomnia.rest/
+
+   * Planning, prototyping
+     * Wireframing/Prototyping https://pencil.evolus.vn/ 
+     * Wireframing HTML https://meetalva.io/
+   * IDEs, text editors, log browser
+     * Conventional
+       * Visual Studio Code https://code.visualstudio.com/download 
+       * Eclipse https://eclipse.org/, Eclipse/PDT https://eclipse.org/pdt/ and PDT Extensions http://p2.pdt-extensions.org/
+       * Windows filter huge files/editor https://github.com/RolandPheasant/TailBlazer/
+       * (windows) Notepad++: open source text editor for windows http://notepad-plus.sourceforge.net/
+       * Atom text editor https://atom.io/ 
+       * For web development Brackets source http://brackets.io/
+       * CSVed, http://csved.sjfrancke.nl/ editor for comma separated values files
+       * Collaborative Editor: http://gobby.0x539.de/trac/
+     * online 
+       * https://eclipse.org/che/ 
+       * Visual Studio Code server https://github.com/codercom/code-server
+   * API Testing
+     * PAW (kommerziell): Mac REST API Client https://luckymarmot.com/paw
+     * API test tool Postman https://www.getpostman.com Insomnia https://insomnia.rest/
+     * SOAP UI, Tool zum Absetzen von SOAP-Anfragen http://sourceforge.net/projects/soapui/files/
+     * Diffy (test different response on same http request) https://github.com/twitter/diffy
+     * Oauth GUI client https://github.com/mitraman/OAuthTestClient
+   * Testing
+     * PHPUnit/Selenium/PhantomJS
+     * Codeception
+   * SCM/Diff
+     * https://git-scm.com/
+     * kdiff3 ''great tool'' to spot differences between two files or two directories (includes merge functionality) http://kdiff3.sourceforge.net/
+     * Git changes visualisiert http://gource.io/
+     * Gitup (mac only) http://gitup.co/
+   * Database
+     * Heidisql Open-Source MySQL DB admin http://www.heidisql.com 
+     * Sequel Pro Opensource Heidi Alternative für Mac https://www.sequelpro.com/
+     * java tool db refactoring/db versioning http://www.liquibase.org/ (windows)
+   * Documentation and UML
+     * Offline documentation: https://kapeli.com/dash für Mac und https://zealdocs.org für Win/Lin
+     * ArgoUML, UML modellierung http://argouml.tigris.org/ altenativ http://www.umlet.com
+     * https://cruise.eecs.uottawa.ca/umple/ UML to source code
+   * Source code analysis
+     * PHP Mess detector static source code analysis https://phpmd.org/
+   * Game development
+     * great 2- and 3d game engine https://godotengine.org/
+     * GDevelop 2d game engine https://gdevelop-app.com/
+   * Browser tools
+     * Browsersync responsive/mobile testing https://www.browsersync.io/
+     * Visual Event bookmarklet to detect JQuery event handler http://www.sprymedia.co.uk/article/Visual+Event+2 
    * LDAP Browser 
      * Apache Directory Studio http://directory.apache.org/studio/ 
      * jxplorer https://sourceforge.net/projects/jxplorer/
-   * SOAP UI, Tool zum Absetzen von SOAP-Anfragen http://sourceforge.net/projects/soapui/files/
-   * Virtual maschines: http://www.virtualbox.org/wiki/Downloads (donwload the open source edition, linux), http://sourceforge.net/projects/vboxwin32/ 
-   * java tool db refactoring/db versioning http://www.liquibase.org/ (windows)
-   * Collaborative Editor: http://gobby.0x539.de/trac/
-   * itext RUPS, http://itextpdf.com/product/itext_rups, analyze structure of PDF-files
-   * Flash decompiler (kommerziell) http://www.flash-decompiler.com 
-   * Flash obfuscator (kommerziell) SWF Encrypt 6.0 (Amayeta - http://www.amayeta.com/software/swfencrypt/).
-   * ArgoUML, UML modellierung http://argouml.tigris.org/ altenativ http://www.umlet.com
-   * GDevelop game engine http://www.en.compilgames.net/main-de.html, 2d game engine https://godotengine.org/
-   * Git changes visualisiert http://gource.io/
-   * Translation application for .po files https://poedit.net/
-   * Oauth GUI client https://github.com/mitraman/OAuthTestClient
-   * Wireframing/Prototyping https://pencil.evolus.vn/ 
-   * Wireframing HTML https://meetalva.io/
-   * Disassembler https://github.com/radareorg/cutter/
-
+   * Virtual maschines: http://www.virtualbox.org/wiki/Downloads (download the open source edition, linux), http://sourceforge.net/projects/vboxwin32/, Vagrant https://www.vagrantup.com/ for dev servers
+   * Dependency Manager
+      * https://getcomposer.org/ Composer for PHP
+      * https://maven.apache.org/ Maven for Java
+      * https://github.com/Microsoft/vcpkg VCPCK for C++
+  * Miscellaneous
+     * itext RUPS, http://itextpdf.com/product/itext_rups, analyze structure of PDF-files
+     * Translation application for .po files https://poedit.net/
+     * https://github.com/jiahaog/nativefier Desktopanwendung von webanwendung erstellen
+     * Disassembler https://github.com/radareorg/cutter/
 
 ### Multimedia
    * Video player: vlc, http://www.videolan.org
