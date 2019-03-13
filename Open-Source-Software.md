@@ -105,7 +105,7 @@ There is also a [[list of open source libraries|Development-resources]]
      * SOAP UI, Tool zum Absetzen von SOAP-Anfragen http://sourceforge.net/projects/soapui/files/
      * Diffy (test different response on same http request) https://github.com/twitter/diffy
      * Oauth GUI client https://github.com/mitraman/OAuthTestClient
-   * Testing, Visualization
+   * Testing
      * PHPUnit/Selenium/PhantomJS
      * Codeception
    * SCM/Diff
@@ -151,6 +151,7 @@ There is also a [[list of open source libraries|Development-resources]]
      * Translation application for .po files https://poedit.net/
      * https://github.com/jiahaog/nativefier Desktopanwendung von webanwendung erstellen
      * Disassembler https://github.com/radareorg/cutter/
+     * Elasticsearch https://opendistro.github.io/for-elasticsearch/
 
 ### Multimedia
    * Video player: vlc, http://www.videolan.org
