@@ -105,7 +105,7 @@ There is also a [[list of open source libraries|Development-resources]]
      * SOAP UI, Tool zum Absetzen von SOAP-Anfragen http://sourceforge.net/projects/soapui/files/
      * Diffy (test different response on same http request) https://github.com/twitter/diffy
      * Oauth GUI client https://github.com/mitraman/OAuthTestClient
-   * Testing
+   * Testing, Visualization
      * PHPUnit/Selenium/PhantomJS
      * Codeception
    * SCM/Diff
@@ -117,10 +117,14 @@ There is also a [[list of open source libraries|Development-resources]]
      * Heidisql Open-Source MySQL DB admin http://www.heidisql.com 
      * Sequel Pro Opensource Heidi Alternative für Mac https://www.sequelpro.com/
      * java tool db refactoring/db versioning http://www.liquibase.org/ (windows)
-   * Documentation and UML
+   * Documentation, Visualization and UML
      * Offline documentation: https://kapeli.com/dash für Mac und https://zealdocs.org für Win/Lin
      * ArgoUML, UML modellierung http://argouml.tigris.org/ altenativ http://www.umlet.com
      * https://cruise.eecs.uottawa.ca/umple/ UML to source code
+     * Regex visualization https://jex.im/regulex/
+     * Sequence Diagrams https://bramp.github.io/js-sequence-diagrams/
+     * Backus-Naur Normalization/Grammar https://bottlecaps.de/rr/ui
+
    * Source code analysis
      * PHP Mess detector static source code analysis https://phpmd.org/
    * App development 
