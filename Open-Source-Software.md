@@ -281,7 +281,6 @@ There is also a [[list of open source libraries|Development-resources]]
    * Open source social map https://www.keplerjs.io/
    * Free Geoserver: http://opengeo.org/products/suite/community/
    * tile cache (proxy) for opengeoserver geowebcache.org
-   * Map software (openstreetmap, opencyclemap): QLandkarte GT
    * OSM to print https://maposmatic.osm-baustelle.de
    * Map software (convert OSM-files to SVG with layers http://maperitive.net/
    * XML-file with country information http://jmatchparser.sourceforge.net/factbook/
