@@ -36,6 +36,7 @@ Curated list of good software resources, which are open source or free (like in 
  * PDF helper tool (cut/merge PDFs pagewise): http://www.pdfsam.org
  * PDF booklet/magazine creator http://pdfbooklet.sourceforge.net/
  * taxbird, http://www.taxbird.de/, only USt and LSt.
+ * https://www.limbas.com/ web based DB access tool
  
 ### Education
  * VLC-based teacher/student PC remote control https://github.com/veyon or linux only http://www.epoptes.org/
