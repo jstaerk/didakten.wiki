@@ -179,6 +179,7 @@ There is also a [[list of open source libraries|Development-resources]]
    * https://padlock.io/, 
    * https://github.com/tildaslash/RatticWeb  
    * https://www.themooltipass.com/ ?
+   * https://teampass.net/
 
 
 ### Security
