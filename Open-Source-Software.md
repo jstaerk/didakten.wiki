@@ -214,6 +214,7 @@ There is also a [[list of open source libraries|Development-resources]]
    * X Server:  https://sourceforge.net/projects/vcxsrv/ https://sourceforge.net/projects/xming/
    * linux system status https://github.com/oguzhaninan/Stacer
    * Linux show system info on background https://github.com/brndnmtthws/conky
+   * Linux watch file system changes IDS (intrusion detection) tripwire https://github.com/Tripwire/tripwire-open-source
    * Identify file type http://mark0.net/soft-tridnet-e.html
    * Encrypt directories https://cryptomator.org/
    * Have multiple remote control RDP sessions simulaneously (unclear if covered by windows license) https://github.com/stascorp/rdpwrap
