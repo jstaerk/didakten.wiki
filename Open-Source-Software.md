@@ -132,6 +132,8 @@ There is also a [[list of open source libraries|Development-resources]]
    * Mobile App Development
      * PhoneGap / Cordova / Ionic https://ionicframework.com/
      * Titanium http://www.appcelerator.com/titanium/
+   * App Backends
+     * https://parseplatform.org/ (hosting e.g. https://www.back4app.com/)
      
    * Game development
      * great 2- and 3d game engine https://godotengine.org/
