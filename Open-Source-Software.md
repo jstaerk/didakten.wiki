@@ -170,6 +170,9 @@ There is also a [[list of open source libraries|Development-resources]]
    * Opensource Webex Alternative http://openmeetings.apache.org/ 
    * Open Broadcaster screencast streaming Software https://obsproject.com/
    * Monaserver RTMP server http://www.monaserver.ovh/
+   * Youtube downloader https://ytdl-org.github.io/youtube-dl/index.html
+   * German public television download https://mediathekview.de
+   
 
 
 ### Password vaults (for teams)
