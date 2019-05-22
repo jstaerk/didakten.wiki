@@ -263,7 +263,8 @@ There is also a [[list of open source libraries|Development-resources]]
    * "burn" boot disks http://sourceforge.net/projects/win32diskimager/
    * Data rescue (hard discs): dd_rescue
    * hex editor (mac) http://ridiculousfish.com/hexfiend/
-   * Hotkeys https://www.autohotkey.com/
+   * Hotkeys (Windows) https://www.autohotkey.com/
+   * Shell (Windows) https://cmder.net/ 
 
 ## Server based
 
