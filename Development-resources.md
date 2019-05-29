@@ -131,7 +131,7 @@ Please refer to https://github.com/jstaerk/didakten/wiki/Open-Source-Software#De
 * Toggles statt checkboxes http://www.bootstraptoggle.com/
 * Admin panel 
    * https://tabler.github.io/ 
-   * https://github.com/mohd-isa/carbon 
+   * https://github.com/seguce92/carbon
    * https://adminlte.io/
 ### Wordpress Plugins
 * Wordpress-Framework/Starter themes 
