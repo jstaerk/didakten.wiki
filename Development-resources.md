@@ -47,9 +47,16 @@ Please refer to https://github.com/jstaerk/didakten/wiki/Open-Source-Software#De
 * PHP charts: http://pchart.sourceforge.net/, (JS) http://www.chartjs.org/
 * PHP password hashing: http://www.openwall.com/phpass/
 * PHP http request library https://github.com/guzzle/guzzle
-* PHP "printr on steroids" http://raveren.github.io/kint/
+* Automatic tests: 
+  * PHPunit https://phpunit.de/
+  * Codeception https://codeception.com/
+  * Behat http://behat.org
+* Debugging
+  * XDebug https://xdebug.org/
+  * Whoops https://github.com/filp/whoops
+  * PHP "printr on steroids" http://raveren.github.io/kint/
 * http://www.opauth.org/ Open Source Authentification for PHP
- * Read and write Excel in PHP http://phpexcel.codeplex.com/, s.a. http://christianhartwig81.wordpress.com/2011/05/08/erste-schritte-mit-phpexcel/
+ * Read and write Excel in PHP (vormals PHPExcel) https://github.com/PHPOffice/PhpSpreadsheet, s.a. http://christianhartwig81.wordpress.com/2011/05/08/erste-schritte-mit-phpexcel/
 
 * https://robo.li/ PHP task runner
  * PHP-Frameworks 
