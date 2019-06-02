@@ -51,6 +51,11 @@ Please refer to https://github.com/jstaerk/didakten/wiki/Open-Source-Software#De
   * PHPunit https://phpunit.de/
   * Codeception https://codeception.com/
   * Behat http://behat.org
+
+* Manual tests
+  * Testlink http://testlink.org/
+  * Systemtestportal http://www.systemtestportal.org/
+
 * Debugging
   * XDebug https://xdebug.org/
   * Whoops https://github.com/filp/whoops
