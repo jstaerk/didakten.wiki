@@ -214,6 +214,14 @@ There is also a [[list of open source libraries|Development-resources]]
    * Web chat: http://www.phpfreechat.net Slack konkurrenten: http.//www.zulip.org , http://Mattermost.org, http://rocket.chat, http://getkandan.com/, https://github.com/keybase/client
    * http://www.msec.it/blog/?page_id=11 Dukto R6 LAN transfer files to multiple clients
 
+### Deployment management
+   * Package management http://www.opsi.org/ 
+   * Package management http://m23.sourceforge.net/ (Linux only), 
+   * Package management https://wpkg.org/ (Windows only), 
+   * linux automated installation fai-project.org, 
+   * Windows updates offline installer https://www.wsusoffline.net/ 
+   * Setup package manager http://ketarin.canneverbe.com/
+
 
 ### System Tools
    * X Server:  https://sourceforge.net/projects/vcxsrv/ https://sourceforge.net/projects/xming/
@@ -226,7 +234,6 @@ There is also a [[list of open source libraries|Development-resources]]
    * Find files by name Everything https://www.voidtools.com/ 
    * OSX install disc creator https://macdaddy.io/install-disk-creator/
    * Open source disk partitioner http://gparted.sourceforge.net/
-   * Deployment: Package management http://www.opsi.org/ http://m23.sourceforge.net/ (Linux only), Windows Update management https://wpkg.org/, linux automated installation fai-project.org, Setup package manager http://ketarin.canneverbe.com/
    * local search engine http://docfetcher.sourceforge.net/de/
    * http://rundeck.org/ job scheduler with user mnt
    * https://etcher.io/ ISO writer
