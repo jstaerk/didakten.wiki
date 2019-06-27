@@ -109,6 +109,7 @@ There is also a [[list of open source libraries|Development-resources]]
    * Testing
      * PHPUnit/Selenium/PhantomJS
      * Codeception
+     * Behat.org
    * SCM/Diff
      * https://git-scm.com/
      * kdiff3 ''great tool'' to spot differences between two files or two directories (includes merge functionality) http://kdiff3.sourceforge.net/
