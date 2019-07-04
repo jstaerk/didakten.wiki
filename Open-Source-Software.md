@@ -344,6 +344,7 @@ There is also a [[list of open source libraries|Development-resources]]
 ### E-Mail, PIM and Productivity (server based)
 * Kolab Groupware
 * Open Xchange Groupware
+* https://sogo.nu/
 * Roundcube Webmailer
 * Squirrelmail  Webmailer
 * presentations
