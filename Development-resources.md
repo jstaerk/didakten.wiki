@@ -6,6 +6,7 @@
 * https://www.freecodecamp.org/ ?
 * Captcha Email addresses https://spamty.eu
 * Captcha everything else https://www.google.com/recaptcha/intro/v3beta.html
+* Software updates: the update framework https://theupdateframework.github.io/
 
 ## Templates, CSS boilerplates
  * https://templated.co/
