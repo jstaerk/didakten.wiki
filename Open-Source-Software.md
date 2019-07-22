@@ -117,11 +117,12 @@ There is also a [[list of open source libraries|Development-resources]]
      * Gitup (mac only) http://gitup.co/
    * Database
      * Heidisql Open-Source MySQL DB admin http://www.heidisql.com 
-     * Sequel Pro Opensource Heidi Alternative für Mac https://www.sequelpro.com/
+     * Sequel Pro Opensource Heidi Alternative for Mac https://www.sequelpro.com/
+     * DBeaver open source java based heidisql-alternative https://dbeaver.io/
      * java tool db refactoring/db versioning http://www.liquibase.org/ (windows)
    * Documentation, Visualization and UML
      * Offline documentation: https://kapeli.com/dash für Mac und https://zealdocs.org für Win/Lin
-     * ArgoUML, UML modellierung http://argouml.tigris.org/ altenativ http://www.umlet.com
+     * ArgoUML, UML modelling http://argouml.tigris.org/ altenativ http://www.umlet.com
      * https://cruise.eecs.uottawa.ca/umple/ UML to source code
      * Regex visualization https://jex.im/regulex/
      * Sequence Diagrams https://bramp.github.io/js-sequence-diagrams/
