@@ -17,6 +17,7 @@ Curated list of good software resources, which are open source or free (like in 
 ### 3d graphics
    * www.blender.org (also game engine)
    * Assimp (3d model converter)
+   * Photogrammetry (create 3d model from multiple 2d pictures) https://alicevision.org/#meshroom (NVIDIA graphic card=CUDA required)
 
 ### Business, Office, Banking, Resource planning
  * Fakturama https://www.fakturama.info/
