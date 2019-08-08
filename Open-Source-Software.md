@@ -395,7 +395,7 @@ There is also a [[list of open source libraries|Development-resources]]
 * Zanata web based translation platform (similar to transifex, but FOSS?) https://github.com/zanata/zanata-platform
 * Logfile analytics: Logstash+Kibana oder bspw. https://grafana.com/
 
-### Identity management
+### Identity management (server based)
 * FreeIPA https://www.freeipa.org
 * http://supervene.com/razdc/
 * https://www.keycloak.org/downloads.html 
@@ -406,6 +406,7 @@ There is also a [[list of open source libraries|Development-resources]]
  * https://github.com/HabitRPG/habitica/ Habit tracking/changing system
  * https://github.com/VirusTotal/yara "The pattern matching swiss knife" for file and malware signatures
  * https://wekan.github.io/ open source kanban
+ * https://pretix.eu/ open source ticketing. The real event tickets, not bug tickets.
  * https://pol.is/home open source survey/sentiment analysis
  * https://solid.mit.edu/ decentralized storage of social data 
  * whistleblower-platform https://securedrop.org/
